@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Unit 03 · Infinitives and Gerunds</title>
+<style>
+:root{--bg:#f4f6fa;--panel:#fff;--ink:#17283a;--muted:#596b7d;--line:#d9e1e9;--accent:#125c54;--soft:#e0f1ed;--bad:#a83b3d;--good:#12694c;--shadow:0 4px 18px #233e5010}
+@media(prefers-color-scheme:dark){:root{--bg:#111b23;--panel:#192731;--ink:#edf5f6;--muted:#a8bcc8;--line:#354955;--accent:#9bdccf;--soft:#25443e;--bad:#ff999a;--good:#89dfac;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e9ae43;outline-offset:3px}button:disabled{opacity:.5;cursor:not-allowed}
+header{background:#123e3c;color:#fff;padding:28px max(18px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center}header h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.045em;margin:0 0 6px;line-height:1.15}header p{margin:0;color:#cce3de}header .stat{white-space:nowrap;text-align:right}header .stat strong{font-size:24px;display:block}nav{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;overflow:auto;gap:5px;padding:9px max(12px,calc((100% - 1120px)/2));scrollbar-width:thin}nav button{border:0;background:transparent;color:var(--muted);padding:10px 14px;white-space:nowrap;border-radius:8px;font-weight:650}nav button.active{background:var(--soft);color:var(--accent)}main{max-width:1120px;margin:auto;padding:24px 16px 70px}h2{font-size:25px;letter-spacing:-.025em;margin:0 0 12px}h3{margin:0 0 10px;font-size:19px}p{margin:8px 0}.muted,.ipa{color:var(--muted)}.small{font-size:13px}.panel,.word,.question{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}.toolbar,.actions,.audio-row,.word-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.toolbar{margin:0 0 15px;justify-content:space-between}.toolbar input{flex:1;min-width:180px}input[type=search],textarea,select{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:10px 12px}textarea{width:100%;min-height:78px;resize:vertical}button.btn{border:1px solid var(--line);border-radius:9px;padding:9px 14px;background:var(--panel);font-weight:600}button.primary{background:var(--accent);color:var(--panel);border-color:var(--accent)}button.known{background:var(--soft);color:var(--accent);border-color:var(--accent)}button.sound{flex:none;display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--panel);color:var(--accent);border-radius:8px;padding:6px 9px;font-size:13px;font-weight:650}button.sound:hover,button.btn:hover{filter:brightness(.96)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.word{display:flex;flex-direction:column;gap:11px}.word-head{justify-content:space-between}.word-head h3{font-size:23px;letter-spacing:-.035em;margin:0}.word-head .num{color:var(--muted);font-size:12px;font-weight:500;letter-spacing:0;margin-right:8px}.meaning{font-weight:650;font-size:17px}.label{font-size:12px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{background:var(--bg);padding:4px 8px;border-radius:6px;font-size:13px}.example{border-left:3px solid var(--line);padding-left:12px}.example .en{font-size:15px;font-weight:550}.example .vi{font-size:14px;color:var(--muted);margin:4px 0 7px}.work{background:var(--soft);padding:12px;border-radius:9px;border:0}.progress{height:7px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:var(--accent);transition:width .2s}.screen[hidden]{display:none!important}.flash{max-width:680px;margin:0 auto}.flashface{width:100%;min-height:250px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:13px;padding:25px;display:grid;place-content:center;text-align:center}.flashface strong{font-size:32px;line-height:1.15}.flashface span{display:block;margin-top:10px}.between{justify-content:space-between}.gblock{margin-bottom:14px}.formula{background:var(--soft);color:var(--accent);font-weight:680;padding:10px 13px;border-radius:8px;margin:8px 0}.gblock ul{padding-left:20px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted)}.table-wrap{overflow:auto}.question{margin:12px 0}.question fieldset{border:0;margin:0;padding:0}.question legend{font-weight:650;padding:0;margin-bottom:10px}.choice{display:flex;gap:9px;align-items:center;padding:9px 12px;margin:5px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer}.choice:has(input:checked){border-color:var(--accent);background:var(--soft)}.correct{color:var(--good)}.incorrect{color:var(--bad)}.feedback{margin-top:10px;font-size:14px;font-weight:600}.answer{background:var(--soft);padding:10px;border-radius:8px;margin:8px 0}.trans{margin-bottom:14px}.reading{font-size:19px;line-height:1.85}.speaking-list li{margin:10px 0}.notice{font-size:13px;color:var(--muted);margin:10px 0 17px}.audio-status{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);max-width:calc(100% - 24px);border:1px solid var(--line);background:var(--panel);padding:10px 14px;border-radius:10px;box-shadow:0 6px 24px #0002;z-index:9;display:flex;gap:12px;align-items:center;font-size:13px}.audio-status[hidden]{display:none}.subtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.active-sub{border-color:var(--accent)!important;background:var(--soft)!important;color:var(--accent)}.empty{padding:30px;text-align:center;color:var(--muted)}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:710px){.grid,.split{grid-template-columns:1fr}header{padding:21px 16px}header .stat strong{font-size:19px}header p{font-size:13px}header .stat{font-size:12px}main{padding:18px 12px 65px}.word,.panel,.question{padding:15px}nav button{padding:9px 12px}.toolbar{align-items:stretch}.flashface{min-height:220px}.reading{font-size:17px}}
+@media print{nav,.sound,.toolbar,.audio-status,.actions,header .stat,button{display:none!important}body{background:white;color:black}.grid{grid-template-columns:1fr 1fr}.word,.panel,.question{box-shadow:none;break-inside:avoid}.screen{display:none!important}#vocab{display:block!important}}
+
+.word-visual{display:block;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:11px;background:var(--bg)}
+.word-visual .tile{display:block;width:100%;aspect-ratio:var(--tile-ratio,1);background-image:var(--vocab-art);background-repeat:no-repeat;background-size:var(--tile-size);background-position:var(--tile-x) var(--tile-y)}
+.word-visual figcaption{padding:7px 10px;font-size:12px;color:var(--muted)}
+.word .word-visual{width:min(100%,340px);align-self:center}
+.flashface .word-visual{width:min(250px,100%);margin:14px auto 0;text-align:left}
+.flashface .word-visual .tile{margin:0;aspect-ratio:var(--tile-ratio,1)}
+.flashface .word-visual figcaption{font-weight:400}
+:root{--vocab-art:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjI4MCIgc3Ryb2tlPSIjMTYzZTQ5IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iMy41Ij48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDApIj48cGF0aCBkPSJNNDAgMTAxQTYwIDYwIDAgMCAxIDE2MCAxMDFaIiBmaWxsPSIjZmZmZGY2IiBzdHJva2U9IiMxNjNlNDkiLz48cGF0aCBkPSJNNTEgOTFRNTQgNjEgODMgNTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE5Nzg2ZSIvPjxwYXRoIGQ9Ik0xMTcgNTVRMTQ2IDYxIDE0OSA5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZWE3OTU4Ii8+PHBhdGggZD0iTTEwMCA5OUw2NyA3NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzZTQ5Ii8+PGNpcmNsZSBjeD0iMTAwIiBjeT0iOTkiIHI9IjYiIGZpbGw9IiMxOTc4NmUiLz48cGF0aCBkPSJNMTIwIDI0SDgwbDEwIC0xMG0tMTAgMTAgMTAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2M2U0OSIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMCkiPjxyZWN0IHg9IjUzIiB5PSIxNSIgd2lkdGg9Ijk0IiBoZWlnaHQ9IjExMCIgcng9IjYiIGZpbGw9IiNmZmZkZjYiLz48cGF0aCBkPSJNNjkgMzVIMTI5TTY5IDQ3SDExMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzZTQ5Ii8+PHJlY3QgeD0iNjciIHk9IjY1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHJ4PSI2IiBmaWxsPSIjODBjOGJlIi8+PHBhdGggZD0iTTY5IDczbDYgNiAxMy0xNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTk3ODZlIi8+PHBhdGggZD0iTTk5IDc1SDEzMU05OSA5OUgxMzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2M2U0OSIvPjxyZWN0IHg9IjY3IiB5PSI5MSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNiIgZmlsbD0iI2ZmZmRmNiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgMCkiPjxyZWN0IHg9IjUzIiB5PSIxNSIgd2lkdGg9Ijk0IiBoZWlnaHQ9IjExMCIgcng9IjYiIGZpbGw9IiNmZmZkZjYiLz48cGF0aCBkPSJNNjkgMzVIMTI5TTY5IDQ3SDExMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzZTQ5Ii8+PHBhdGggZD0iTTY5IDY4SDEyNk02OSA5MEgxMjBNNjkgMTA2SDk5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjNlNDkiLz48cGF0aCBkPSJNNjEgNzdMMTM5IDU4IiBmaWxsPSJub25lIiBzdHJva2U9IiNlYTc5NTgiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjAwIDApIj48cmVjdCB4PSI1MyIgeT0iMTUiIHdpZHRoPSI5NCIgaGVpZ2h0PSIxMTAiIHJ4PSI2IiBmaWxsPSIjZmZmZGY2Ii8+PHBhdGggZD0iTTY5IDM1SDEyOU02OSA0N0gxMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE2M2U0OSIvPjx0ZXh0IHg9IjEwMCIgeT0iODgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyNyIgc3Ryb2tlPSJub25lIiBmaWxsPSIjZWE3OTU4Ij4rJDUwPC90ZXh0PjxwYXRoIGQ9Ik03NSAxMDFIMTI1IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjNlNDkiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAwIDApIj48cmVjdCB4PSI0MCIgeT0iMjkiIHdpZHRoPSIzNyIgaGVpZ2h0PSIyMyIgcng9IjYiIGZpbGw9IiNlYTc5NTgiLz48cmVjdCB4PSIxMjUiIHk9IjkwIiB3aWR0aD0iMzciIGhlaWdodD0iMjMiIHJ4PSI2IiBmaWxsPSIjZWE3OTU4Ii8+PHBhdGggZD0iTTYyIDExN0M2MiAzOCAxMzkgMTAwIDEzOSAxOUwxMjkgMzFNMTM5IDE5bDEwIDEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjNlNDkiLz48cmVjdCB4PSI4NiIgeT0iNTAiIHdpZHRoPSIyOCIgaGVpZ2h0PSI0MyIgcng9IjYiIGZpbGw9IiNmZmJjNjIiLz48cmVjdCB4PSI5MCIgeT0iNTgiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNmZmZkZjYiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxNDApIj48cmVjdCB4PSI4MSIgeT0iMzYiIHdpZHRoPSI3NSIgaGVpZ2h0PSI3MiIgcng9IjYiIGZpbGw9IiNmZmJjNjIiLz48cGF0aCBkPSJNODEgNTZIMTU2TTExMCAzNlY2N0gxMjdWMzYiIGZpbGw9IiNmZmZkZjYiIHN0cm9rZT0iIzE2M2U0OSIvPjxwYXRoIGQ9Ik0yOCA1MEg2OE00NCA3MUg2N00yMSA5Mkg2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzZTQ5Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxNDApIj48cmVjdCB4PSIzNSIgeT0iNjAiIHdpZHRoPSI2NSIgaGVpZ2h0PSI1MSIgcng9IjYiIGZpbGw9IiNmZmJjNjIiLz48cGF0aCBkPSJNNTMgNjBWNDhIODFWNjBNMzUgODBIMTAwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjNlNDkiLz48cGF0aCBkPSJNOTIgNTBsMjkgLTggOCAtMjYgOSAtMiAyIDI0IDI4IC02IDcgNiAtMzQgMTUgLTEgMjUgLTkgNCAtNiAtMjUgLTI0IDZaIiBmaWxsPSIjZmZmZGY2IiBzdHJva2U9IiMxNjNlNDkiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwIDE0MCkiPjxyZWN0IHg9Ijg0IiB5PSI0NiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjI5IiByeD0iNiIgZmlsbD0iIzE5Nzg2ZSIvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjMzIiByPSIxMyIgZmlsbD0iI2ZmYmM2MiIvPjxyZWN0IHg9IjYwIiB5PSI3NSIgd2lkdGg9IjgwIiBoZWlnaHQ9IjQ4IiByeD0iNiIgZmlsbD0iI2ZmYmM2MiIvPjxwYXRoIGQ9Ik04MCA3NUw3MiA1Mkg2ME0zOSAzMWwxNSAxME0xNjEgMzFsLTE1IDEwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjNlNDkiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI5NiIgcj0iMTAiIGZpbGw9IiNmZmZkZjYiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjAwIDE0MCkiPjxjaXJjbGUgY3g9IjQ5IiBjeT0iNzAiIHI9IjIzIiBmaWxsPSIjZmZiYzYyIi8+PGNpcmNsZSBjeD0iMTUxIiBjeT0iNzAiIHI9IjIzIiBmaWxsPSIjODBjOGJlIi8+PHRleHQgeD0iNDkiIHk9Ijc4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE2M2U0OSI+JDwvdGV4dD48dGV4dCB4PSIxNTEiIHk9Ijc4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjIiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE2M2U0OSI+JDwvdGV4dD48cGF0aCBkPSJNNzkgNzBIMTIxbC0xMS0xMW0xMSAxMS0xMSAxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzZTQ5Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwMCAxNDApIj48cGF0aCBkPSJNMzUgMjRWMTE0SDE3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzZTQ5Ii8+PHBhdGggZD0iTTQ1IDgwTDY4IDQzIDkxIDkxIDExNyAzMiAxNDIgNzMgMTY4IDQwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxOTc4NmUiLz48L2c+PC9zdmc+")}
+ .tile{background-color:#e7f3ef}
+ .word .word-visual{width:min(100%,250px)}
+ .flashface .word-visual{width:min(190px,100%)}
+ .flashface strong{font-size:clamp(21px,5vw,30px)}
+ summary{cursor:pointer;color:var(--accent);font-weight:650;padding:5px}
+ body{overflow-wrap:anywhere}fieldset,.word,.panel,.toolbar>*{min-width:0}
+ select,input,textarea{max-width:100%}
+ #paper{width:100%;margin:8px 0 14px}
+ #passage:empty{display:none}
+ #passage{line-height:1.8}
+ h1{max-width:760px}
+ .flashface span{min-width:0}
+ .flashface .tile{margin-top:0}
+ [hidden]{display:none!important}
+ @media(max-width:520px){.toolbar input{flex-basis:100%}.flashface{padding:14px}.word-head{flex-wrap:wrap}.word-head h3{font-size:21px}}
+ 
+.notes{scroll-margin-top:72px;margin:16px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.notes>summary{padding:16px;background:var(--soft);font-size:17px}
+.notes summary small,.notes h3 small{font-weight:500;margin-left:8px}
+.note-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 16px 0}
+.note-tools input{flex:1 1 220px;min-width:0}
+.note-tools select{flex:0 1 auto}
+.note-tools :is(input,select){font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:10px 12px}
+#noteStatus{font-size:14px;color:var(--muted)}
+#noteList{padding:0 16px 16px}
+.notes h3{font-size:17px;margin:22px 0 8px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.notes h3 small{color:var(--muted);font-size:14px}
+.notes dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;margin:0}
+.notes dl>div{position:relative;padding:16px 0;border-bottom:1px solid var(--line)}
+.notes dt,.notes dd{padding-right:50px}
+.notes dt{font-weight:700;color:var(--accent)}
+.notes dd{margin:3px 0 0;font-size:15px}
+.notes .sound{position:absolute;right:0;top:12px;display:grid;place-items:center;width:40px;height:40px;padding:0;background:var(--soft);color:var(--accent);border:1px solid transparent;border-radius:50%}
+.notes .note-example{position:relative;margin:12px 0 0;padding:0 48px 0 12px;border-left:3px solid var(--line);line-height:1.55}
+.notes .note-example strong{color:var(--accent)}
+.notes .note-example span{display:block}
+.notes .note-example .translation{color:var(--muted);margin-top:4px;font-size:14px}
+.notes .note-example .sound{top:0;background:transparent;border-color:var(--line)}
+.notes .note-caption{margin:10px 16px 0;color:var(--muted);font-size:14px}
+.notes .sound:hover{border-color:currentColor}
+.notes :focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+@media(max-width:710px){.notes dl{grid-template-columns:1fr}.note-tools select{flex:1}.notes summary small{display:block;margin-left:18px}}
+</style>
+</head>
+<body>
+<header><div><h1>Unit 03 · Infinitives and Gerunds</h1><p>Vocabulary · Business English · B1–B2</p></div><div class="stat"><strong id="headerCount">0/10</strong>từ đã thuộc</div></header>
+<nav aria-label="Nội dung bài học"><button data-tab="vocab" class="active">Từ vựng</button><button data-tab="flashcards">Flashcards</button><button data-tab="grammar">Ngữ pháp</button><button data-tab="practice">Bài tập</button><button data-tab="speaking">Speaking</button></nav>
+<main>
+<section id="vocab" class="screen"><h2>10 từ vựng</h2><div class="toolbar"><input id="search" type="search" placeholder="Tìm từ, nghĩa hoặc cụm từ…" aria-label="Tìm từ vựng"><select id="filter" aria-label="Lọc từ vựng"><option value="all">Tất cả</option><option value="unlearned">Chưa thuộc</option><option value="learned">Đã thuộc</option></select><select id="audioMode" aria-label="Nguồn phát âm"><option value="google">Google TTS</option><option value="browser">Giọng thiết bị</option></select><label class="small">Tốc độ <select id="rate" aria-label="Tốc độ"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select></label></div><div class="progress" aria-label="Tiến độ"><div id="wordProgress"></div></div><p id="vocabCount" class="muted small"></p><p class="notice">Nhấn nút loa để nghe ngay trong trang. Google TTS cần Internet; nếu không phát được, trang thử dùng giọng tiếng Anh của thiết bị.</p><details class="notes">
+<summary>Ghi chú viết tay và từ mở rộng <small id="noteTotal"></small></summary>
+<div class="note-tools">
+  <input id="noteSearch" type="search" aria-label="Tìm trong ghi chú" placeholder="Tìm ghi chú Anh / Việt…">
+  <select id="noteGroup" aria-label="Chủ đề ghi chú"><option value="">Tất cả chủ đề</option></select>
+  <span id="noteStatus" role="status"></span>
+</div>
+<p class="note-caption">Ví dụ bổ sung · Nhấn loa bên cạnh từ hoặc câu để nghe riêng từng phần.</p>
+<div id="noteList"></div>
+</details><div class="grid" id="wordGrid"></div></section>
+<section id="flashcards" class="screen" hidden><h2>Flashcards</h2><div class="panel flash"><div class="actions between"><span id="flashCount" class="muted"></span><span id="flashKnown" class="muted"></span></div><div class="progress"><div id="flashProgress"></div></div><button class="flashface" id="flashFace" title="Lật thẻ"></button><div class="actions between" style="margin-top:14px"><button class="btn" id="prev">← Trước</button><button class="sound" id="flashAudio">🔊 Nghe</button><button class="btn primary" id="markFlash">Đã thuộc</button><button class="btn" id="next">Tiếp →</button></div><div class="actions" style="margin-top:12px"><button class="btn" id="review">Ôn từ chưa thuộc</button><button class="btn" id="shuffle">Xáo trộn</button><button class="btn" id="reset">Đặt lại tiến độ</button></div></div></section>
+<section id="grammar" class="screen" hidden><h2>Infinitives and Gerunds</h2><p class="muted">Phần giải thích bổ sung dựa trên ví dụ và bài tập trong ảnh.</p><div class="grid" id="grammarGrid"></div></section><section id="practice" class="screen" hidden><h2>Practice test</h2><div class="subtabs"><button class="btn active-sub" data-ex="quiz">Trắc nghiệm</button><button class="btn" data-ex="translation">Dịch câu</button></div><div id="quiz"><label>Chọn bộ câu hỏi<select id="paper"></select></label><div class="panel" id="passage"></div><p class="muted">Chọn đáp án phù hợp nhất cho mỗi câu. Nộp bài để xem điểm và giải thích.</p><form id="quizForm"><div id="quizQuestions"></div><div class="actions"><button type="submit" class="btn primary">Nộp bài</button><button type="button" class="btn" id="quizReset">Làm lại</button><strong id="score" aria-live="polite"></strong></div></form></div><div id="translation" hidden><p class="muted">Bài bổ sung · Viết câu tiếng Anh rồi mở đáp án mẫu để tự đối chiếu.</p><div id="translationList"></div><button class="btn" id="showAll">Hiện tất cả đáp án</button></div></section><section id="speaking" class="screen" hidden><h2>Speaking · Checkout performance</h2><div class="panel"><h3>Reading & Shadowing · Bổ sung</h3><p class="muted">Nghe cả đoạn không nhìn chữ. Nghe lại từng câu ở 0.75×, bắt chước trọng âm rồi thu âm và so sánh ở 1×.</p><div id="reading" class="reading"></div><div class="actions"><button class="btn primary" id="readAll">🔊 Nghe cả đoạn</button></div></div><div class="panel" style="margin-top:14px"><h3>Discussion Questions</h3><p class="muted">Trả lời mỗi câu 30–60 giây, sử dụng từ vừa học.</p><ol id="discussion" class="speaking-list"></ol></div><div class="panel" style="margin-top:14px"><h3>Kế hoạch ôn tập 60 phút</h3><table><tbody><tr><td>Từ vựng</td><td>20 phút</td><td>Học cụm từ và phát âm</td></tr><tr><td>Ngữ pháp</td><td>10 phút</td><td>Ôn to V và V-ing</td></tr><tr><td>Writing</td><td>15 phút</td><td>Trắc nghiệm và dịch câu</td></tr><tr><td>Speaking</td><td>15 phút</td><td>Shadowing và trả lời câu hỏi</td></tr></tbody></table></div></section>
+</main>
+<div class="audio-status" id="audioStatus" hidden role="status"><span id="audioMessage"></span><button class="btn" id="stopAudio">Dừng</button></div>
+<script>
+const words=[["alleviate", "/əˈliːvieɪt/", "v.", "giảm bớt", ["alleviation (n)", "ease, relieve"], ["alleviate concerns about", "alleviate pain"], [["The decline in automobile imports alleviated concerns about the country's trade deficit.", "Việc giảm nhập khẩu ô tô đã xoa dịu lo ngại về thâm hụt thương mại của đất nước."]], ["Extra servers helped alleviate the pressure on our network.", "Các máy chủ bổ sung giúp giảm tải cho mạng."]], ["undertake", "/ˌʌndɚˈteɪk/", "v.", "đảm nhận, thực hiện", ["undertook, undertaken", "undertaking (n)", "conduct a study"], ["undertake a study", "undertake to do something"], [["The city council is undertaking a study to decide whether to open public beaches.", "Hội đồng thành phố đang nghiên cứu xem có nên mở các bãi biển công cộng hay không."]], ["We agreed to undertake a security review.", "Chúng tôi đồng ý đảm nhận việc rà soát bảo mật."]], ["omit", "/oʊˈmɪt/", "v.", "bỏ qua, bỏ sót", ["omission (n)", "omitted, omitting", "leave out"], ["omit details", "omit something from a report"], [["When compiling meeting reports, please remember to omit unimportant details.", "Khi tổng hợp báo cáo cuộc họp, hãy nhớ bỏ qua các chi tiết không quan trọng."]], ["Please omit client names from the demo.", "Hãy bỏ tên khách hàng khỏi bản trình diễn."]], ["incur", "/ɪnˈkɝː/", "v.", "phải chịu, phát sinh", ["incurred, incurring", "incurrence (n)", "sustain a loss"], ["incur an extra fee", "incur a heavy loss"], [["A late payment incurs a $50 fee.", "Thanh toán trễ sẽ bị tính phí 50 đô la."]], ["Will we incur additional storage costs?", "Chúng ta có phải chịu thêm chi phí lưu trữ không?"]], ["maneuver", "/məˈnuːvɚ/", "v.", "điều khiển, xoay xở", ["maneuverable (adj)", "maneuverability (n)", "steer"], ["highly maneuverable", "maneuver through traffic"], [["This compact car is easy to maneuver in heavy city traffic.", "Chiếc xe nhỏ gọn này dễ điều khiển giữa phố đông."]], ["The robot can maneuver around desks.", "Robot có thể di chuyển vòng qua các bàn làm việc."]], ["expedite", "/ˈekspədaɪt/", "v.", "đẩy nhanh", ["expedited (adj)", "speed up"], ["expedite delivery", "expedited service", "expedited shipping"], [["We will expedite delivery of your order and send it via National Express.", "Chúng tôi sẽ đẩy nhanh việc giao đơn hàng của bạn qua National Express."]], ["Could you expedite the approval process?", "Bạn có thể đẩy nhanh quy trình phê duyệt không?"]], ["entail", "/ɪnˈteɪl/", "v.", "đòi hỏi, kéo theo", ["entailment (n)", "involve, require"], ["entail doing something", "entail frequent travel"], [["The position entails frequent travel to our regional office in Kuala Lumpur.", "Vị trí này đòi hỏi thường xuyên đi công tác đến văn phòng khu vực của chúng tôi ở Kuala Lumpur."]], ["This upgrade entails restarting the server.", "Lần nâng cấp này đòi hỏi khởi động lại máy chủ."]], ["officiate", "/əˈfɪʃieɪt/", "v.", "chủ trì nghi lễ, làm trọng tài", ["officiant (n)", "official (n/adj)", "preside"], ["officiate at a ceremony"], [["Edward Raston will officiate at the opening ceremony for the new bridge.", "Edward Raston sẽ chủ trì lễ khánh thành cây cầu mới."]], ["Our director will officiate at the awards ceremony.", "Giám đốc của chúng tôi sẽ chủ trì lễ trao giải."]], ["remit", "/rɪˈmɪt/", "v.", "gửi tiền, thanh toán", ["remittance (n)", "remitted", "wire money"], ["remit payment to", "upon receipt of = ngay khi nhận"], [["Please remit payment upon receipt of this notice.", "Vui lòng thanh toán ngay khi nhận thông báo này."]], ["We remit the license fee each May.", "Chúng tôi chuyển phí giấy phép vào tháng 5 hằng năm."]], ["fluctuate", "/ˈflʌktʃueɪt/", "v.", "dao động", ["fluctuation (n)", "fluctuating (adj)", "vary"], ["fluctuate widely", "fluctuate between A and B"], [["The temperature fluctuates widely from summer to winter in this region.", "Nhiệt độ ở vùng này biến động lớn giữa mùa hè và mùa đông."]], ["Server usage fluctuates throughout the day.", "Mức sử dụng máy chủ dao động suốt ngày."]]];
+const artCaptions=["Áp lực giảm trên đồng hồ đo", "Nhận nhiệm vụ mới trong danh sách", "Một dòng bị gạch khỏi báo cáo", "Hóa đơn phát sinh thêm 50 đô la", "Xe lách qua chướng ngại vật", "Kiện hàng được chuyển nhanh", "Công việc đòi hỏi đi lại bằng máy bay", "Người chủ trì đứng trên bục lễ", "Chuyển tiền từ tài khoản này sang tài khoản khác", "Biểu đồ tăng giảm liên tục"];
+function visual(i,caption=true){
+ const style='--tile-x:'+i%5*25+'%;--tile-y:'+Math.floor(i/5)*100/(words.length/5-1)+'%;--tile-size:500% '+words.length*20+'%;--tile-ratio:10/7';
+  const tile='<span class="tile" role="img" aria-label="'+esc(artCaptions[i])+'" style="'+style+'"></span>';
+ return caption?'<figure class="word-visual">'+tile+'<figcaption>'+esc(artCaptions[i])+'</figcaption></figure>':'<span class="word-visual">'+tile+'</span>';
+}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function audioButton(s,label="Nghe"){return '<button type="button" class="sound" data-say="'+esc(s)+'" aria-label="Nghe: '+esc(s)+'">🔊 '+esc(label)+'</button>'}
+function example(pair,work=false){return '<div class="example '+(work?'work':'')+'">'+(work?'<div class="label">Bổ sung · Workplace English</div>':'')+'<div class="en" lang="en">'+esc(pair[0])+'</div><div class="vi">'+esc(pair[1])+'</div>'+audioButton(pair[0])+'</div>'}
+function getStored(){try{return JSON.parse(localStorage.getItem("unit03-known-v1")||"[]")}catch{return []}}
+const stored=getStored();let learned=new Set(Array.isArray(stored)?stored.filter(i=>Number.isInteger(i)&&i>=0&&i<words.length):[]);
+function save(){try{localStorage.setItem("unit03-known-v1",JSON.stringify([...learned]))}catch{}}
+function updateProgress(){let p=learned.size/words.length*100;$("headerCount").textContent=learned.size+"/10";$("wordProgress").style.width=p+"%";$("flashProgress").style.width=p+"%";$("flashKnown").textContent="Đã thuộc "+learned.size+"/10"}
+function renderWords(){let query=$("search").value.toLocaleLowerCase().trim(),f=$("filter").value;let list=words.map((w,i)=>[w,i]).filter(([w,i])=>JSON.stringify(w).toLocaleLowerCase().includes(query)&&(f==="all"||(f==="learned"&&learned.has(i))||(f==="unlearned"&&!learned.has(i))));$("vocabCount").textContent=list.length+" / 10 từ";$("wordGrid").innerHTML=list.map(([w,i])=>'<article class="word"><div class="word-head"><h3><span class="num">'+String(i+1).padStart(2,"0")+'</span><span lang="en">'+w[0]+'</span></h3>'+audioButton(w[0])+'</div><div class="ipa">'+w[1]+' · '+w[2]+'</div><div class="meaning">'+esc(w[3])+'</div>'+visual(i)+'<div><div class="label">Unit 03 · Word family & từ gần nghĩa</div><div class="tags">'+w[4].map(x=>'<span class="tag">'+esc(x)+'</span>').join("")+'</div></div><div><div class="label">Collocations & cấu trúc</div>'+w[5].map(x=>'<div class="small">'+esc(x)+'</div>').join("")+'</div><div class="label">Ví dụ giáo trình · đã hiệu đính</div>'+w[6].map(x=>example(x)).join("")+example(w[7],true)+'<button class="btn '+(learned.has(i)?"known":"")+'" data-mark="'+i+'" aria-pressed="'+learned.has(i)+'">'+(learned.has(i)?"✓ Đã thuộc":"Đánh dấu đã thuộc")+'</button></article>').join("")||'<p class="empty">Không tìm thấy từ phù hợp.</p>';updateProgress()}
+$("search").addEventListener("input",renderWords);$("filter").addEventListener("change",renderWords);
+let order=words.map((_,i)=>i),pos=0,flip=false;
+function renderFlash(){$("review").textContent=reviewing?"Tất cả thẻ":"Ôn từ chưa thuộc";
+ $("flashAudio").textContent=flip?"🔊 Nghe câu":"🔊 Nghe từ";
+ for(const id of ["flashFace","flashAudio","prev","next","markFlash","shuffle"])$(id).disabled=!order.length;
+ if(!order.length){$("flashFace").textContent="Bạn đã thuộc tất cả các từ."; $("flashCount").textContent="Hoàn thành";$("markFlash").textContent="Đã thuộc";updateProgress();return}
+ let i=order[pos],w=words[i];$("flashCount").textContent="Thẻ "+(pos+1)+"/"+order.length;$("flashFace").innerHTML=flip?'<strong>'+esc(w[3])+'</strong><span>'+esc(w[5][0])+'</span>'+visual(i,false)+'<span lang="en">'+esc(w[7][0])+'</span><span class="small">'+esc(w[7][1])+'</span>'+'<span class="small muted">Nhấn để xem từ tiếng Anh</span>':'<strong lang="en">'+esc(w[0])+'</strong><span>'+esc(w[1])+'</span><span class="small muted">Nhấn để xem nghĩa</span>';$("markFlash").textContent=learned.has(i)?"✓ Đã thuộc":"Đánh dấu đã thuộc";$("markFlash").className="btn "+(learned.has(i)?"known":"primary");$("markFlash").setAttribute("aria-pressed",learned.has(i));updateProgress()}
+ let reviewing=false;
+ function deck(){order=words.map((_,i)=>i).filter(i=>!reviewing||!learned.has(i));pos=0;flip=false;renderFlash()}
+ $("review").onclick=()=>{reviewing=!reviewing;deck()};
+ function toggle(i){
+ learned.has(i)?learned.delete(i):learned.add(i);save();renderWords();
+ if(reviewing){order=order.filter(j=>!learned.has(j));if(!learned.has(i)&&!order.includes(i))order.push(i);if(pos>=order.length)pos=0;flip=false}
+ renderFlash()}
+ $("flashFace").onclick=()=>{flip=!flip;renderFlash()};$("prev").onclick=()=>{pos=(pos+order.length-1)%order.length;flip=false;renderFlash()};$("next").onclick=()=>{pos=(pos+1)%order.length;flip=false;renderFlash()};$("markFlash").onclick=()=>toggle(order[pos]);$("flashAudio").onclick=()=>speak(flip?words[order[pos]][7][0]:words[order[pos]][0]);$("shuffle").onclick=()=>{for(let i=order.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}pos=0;flip=false;renderFlash()};$("reset").onclick=()=>{if(confirm("Xóa toàn bộ tiến độ đã thuộc?")){learned.clear();reviewing=false;deck();save();pos=0;flip=false;renderWords();renderFlash()}};
+let currentAudio=null,requestId=0,hideTimer=null;
+function audioState(msg){clearTimeout(hideTimer);$("audioStatus").hidden=false;$("audioMessage").textContent=msg}
+function hideAudio(){clearTimeout(hideTimer);$("audioStatus").hidden=true}
+function stopAudio(){requestId++;if(currentAudio){currentAudio.pause();currentAudio.src="";currentAudio=null}if("speechSynthesis" in window)window.speechSynthesis.cancel();hideAudio()}
+$("stopAudio").onclick=stopAudio;
+function splitSpeech(text){const chunks=[];let chunk="";for(const w of text.split(/\s+/)){if(chunk&&(chunk+" "+w).length>175){chunks.push(chunk);chunk=w}else chunk=chunk?chunk+" "+w:w}if(chunk)chunks.push(chunk);return chunks}
+function googleUrl(text){return "https://translate.google.com/translate_tts?ie=UTF-8&total=1&idx=0&client=tw-ob&tl=en-US&q="+encodeURIComponent(text)+"&textlen="+text.length}
+function browserSpeak(text,id,fallback=false){if(id!==requestId)return;if(!("speechSynthesis" in window)){audioState("Không phát được âm thanh trên trình duyệt này.");hideTimer=setTimeout(hideAudio,7000);return}const utter=new SpeechSynthesisUtterance(text);utter.lang="en-US";utter.rate=Number($("rate").value);const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang==="en-US");if(voice)utter.voice=voice;utter.onstart=()=>{if(id===requestId)audioState(fallback?"Google TTS không khả dụng · Đang đọc bằng giọng thiết bị":"Đang đọc · Giọng thiết bị")};utter.onend=()=>{if(id===requestId)hideAudio()};utter.onerror=()=>{if(id===requestId){audioState("Không phát được. Hãy thử mở file trong trình duyệt khác.");hideTimer=setTimeout(hideAudio,6000)}};audioState(fallback?"Google TTS không khả dụng · Thử giọng thiết bị…":"Đang tải giọng thiết bị…");try{speechSynthesis.speak(utter)}catch{utter.onerror()}}
+function speak(text){stopAudio();let id=requestId;if($("audioMode").value==="browser"){browserSpeak(text,id);return}let parts=splitSpeech(text),k=0;function play(){if(id!==requestId)return;if(k>=parts.length){hideAudio();return}let a=new Audio();currentAudio=a;a.preload="auto";a.playbackRate=Number($("rate").value);let failed=false;const fail=()=>{if(failed||id!==requestId)return;failed=true;clearTimeout(timer);a.pause();a.src="";browserSpeak(parts.slice(k).join(" "),id,true)};let timer=setTimeout(fail,6500);a.onplaying=()=>{clearTimeout(timer);if(id===requestId)audioState("Đang nghe · Google TTS")};a.onended=()=>{clearTimeout(timer);if(failed||id!==requestId)return;k++;play()};a.onerror=fail;audioState("Đang tải phát âm…");a.src=googleUrl(parts[k]);a.play().catch(fail)}play()}
+document.addEventListener("click",e=>{const say=e.target.closest("[data-say]");if(say)speak(say.dataset.say);const mark=e.target.closest("[data-mark]");if(mark)toggle(Number(mark.dataset.mark));const tab=e.target.closest("[data-tab]");if(tab){stopAudio();document.querySelectorAll("[data-tab]").forEach(b=>{b.classList.toggle("active",b===tab);b.setAttribute("aria-current",b===tab?"page":"false")});document.querySelectorAll(".screen").forEach(s=>s.hidden=s.id!==tab.dataset.tab);window.scrollTo({top:0,behavior:"instant"})}const ex=e.target.closest("[data-ex]");if(ex){document.querySelectorAll("[data-ex]").forEach(b=>b.classList.toggle("active-sub",b===ex));$("quiz").hidden=ex.dataset.ex!=="quiz";$("translation").hidden=ex.dataset.ex!=="translation"}});
+const grammar=[["03 · Mục đích và dự định", "hope, intend, wish, plan + to V · in order to V", "Dùng to V để hướng tới hành động chưa thực hiện. Sau goal, aim, purpose, target + be thường dùng to V. In order to đi với động từ, so that đi với mệnh đề. Tránh hope doing. Even if là ngay cả khi, không chỉ mục đích.", "We hope to launch in May.", "Chúng tôi hy vọng ra mắt vào tháng 5.", "We hired a tester so that we could release sooner.", "Chúng tôi thuê người kiểm thử để có thể phát hành sớm hơn."], ["03 · Hoạt động như một danh từ", "V-ing + V số ít · consider, suggest, entail, involve + V-ing", "Khi nói về chính hoạt động, dùng danh động từ làm chủ ngữ hoặc tân ngữ. Tránh suggest to review. Có thể dùng suggest that we review. Sau encourage cần người trước to V.", "Testing early saves time.", "Kiểm thử sớm giúp tiết kiệm thời gian.", "I suggest reviewing the proposal.", "Tôi đề xuất xem lại phương án."], ["03 · Nhận diện giới từ", "by, instead of, before, look forward to + V-ing", "Thử thay bằng danh từ. Look forward to the meeting đúng nên dùng meeting hoặc seeing, tránh look forward to see. By chỉ cách thức, instead of chỉ sự thay thế. Phân biệt với wish to pay.", "I look forward to meeting the client.", "Tôi mong được gặp khách hàng.", "We reduced costs by sharing servers.", "Chúng tôi giảm chi phí bằng cách dùng chung máy chủ."], ["03 · Đổi dạng, đổi nghĩa", "remember to V ↔ remember V-ing · stop to V ↔ stop V-ing", "To V hướng đến việc cần nhớ hoặc mục đích dừng lại. V-ing chỉ việc đã làm hoặc đang ngừng làm. Đừng dùng stop to send khi muốn ngừng gửi.", "Remember to send the report.", "Hãy nhớ gửi báo cáo.", "I remember sending the report.", "Tôi nhớ mình đã gửi báo cáo.", "We stopped sending alerts.", "Chúng tôi ngừng gửi cảnh báo.", "We stopped to check the logs.", "Chúng tôi dừng lại để kiểm tra nhật ký."]];const groups=[["Bổ sung · TOEIC Part 5", [], [["We intend to ___ the new policy in May.", ["implemented", "implementing", "implement", "implementation"], 2, "Sau intend to dùng động từ nguyên mẫu."], ["The board suggested ___ the launch.", ["delaying", "delay", "delayed", "delays"], 0, "Suggest đi trực tiếp với V-ing."], ["Please refrain from ___ client names.", ["reveal", "revealing", "reveals", "revealed"], 1, "From là giới từ nên theo sau là danh động từ."], ["The new role entails ___ to different offices.", ["traveled", "travels", "traveler", "traveling"], 3, "Entail đi với danh từ hoặc V-ing."], ["We hired two analysts ___ the risks.", ["to evaluate", "evaluated", "evaluates", "evaluation"], 0, "To evaluate chỉ mục đích tuyển người."], ["There is ___ time left for a second test.", ["not", "no", "never", "none"], 1, "No đứng trước danh từ time."], ["The patch is fast, stable, and ___.", ["reliably", "reliability", "reliable", "rely"], 2, "Ba tính từ song song cùng mô tả bản vá."], ["You must comply ___ the new rules.", ["on", "to", "for", "with"], 3, "Comply luôn đi với with trước quy định."], ["Please inform the team ___ the change.", ["of", "at", "by", "into"], 0, "Inform someone of something là thông báo cho ai về việc gì."], ["The extra cost did not ___ our budget.", ["exceeds", "exceed", "exceeded", "exceeding"], 1, "Did mang thì quá khứ, động từ chính giữ nguyên mẫu."], ["We chose ___ the release date yet.", ["not announce", "not announces", "not to announce", "not announced"], 2, "Chose đi với to V. Phủ định thông thường là not to V."], ["Our manager encouraged us ___ in the workshop.", ["participating", "participated", "participate", "to participate"], 3, "Encourage + người + to V."]]], ["03 · Check-up A–C", [], [["conduct", ["làm tăng thêm", "thực hiện", "phân công", "ảnh hưởng", "làm thay đổi"], 1, "Conduct a study = undertake a study."], ["assign", ["làm tăng thêm", "thực hiện", "phân công", "ảnh hưởng", "làm thay đổi"], 2, "Assign a task to someone."], ["vary", ["làm tăng thêm", "thực hiện", "phân công", "ảnh hưởng", "làm thay đổi"], 4, "Vary là thay đổi hoặc làm thay đổi."], ["enhance", ["nâng cao", "thực hiện", "phân công", "ảnh hưởng", "làm thay đổi"], 0, "Enhance quality là nâng cao chất lượng."], ["affect", ["làm tăng thêm", "thực hiện", "phân công", "ảnh hưởng", "làm thay đổi"], 3, "Affect là động từ tác động đến."], ["___ positively to the news", ["alleviate", "fulfill", "react", "soar", "boost"], 2, "Phản ứng tích cực với tin tức."], ["programs to ___ traffic problems", ["alleviate", "fulfill", "react", "soar", "boost"], 0, "Giảm bớt vấn đề giao thông."], ["___ the job's requirements", ["alleviate", "fulfill", "react", "soar", "boost"], 1, "Đáp ứng yêu cầu công việc."], ["___ the local economy", ["alleviate", "fulfill", "react", "soar", "boost"], 4, "Thúc đẩy kinh tế địa phương. Soar là tăng vọt, không nhận tân ngữ này."], ["The firm will ___ a new marketing plan.", ["guarantee", "maneuver", "accompany", "implement", "fluctuate"], 3, "Implement là triển khai."], ["Hotel room rates may ___ according to the season.", ["guarantee", "maneuver", "accompany", "implement", "fluctuate"], 4, "Giá phòng có thể dao động theo mùa."], ["We ___ the lowest prices on songbooks.", ["guarantee", "maneuver", "accompany", "implement", "fluctuate"], 0, "Guarantee là bảo đảm."]]], ["03 · ETS Test", [], [["Before reversing your vehicle, be sure that nothing ___ your view.", ["concedes", "obstructs", "notices", "intensifies"], 1, "Obstruct your view là che khuất tầm nhìn."], ["Landgrove Real Estate's revenue typically ___ during the winter months and then recovers in the spring.", ["declines", "delays", "impacts", "impedes"], 0, "Doanh thu giảm rồi hồi phục."], ["Studies ___ that students learn most effectively when information is presented in an interactive format.", ["indulge", "interpret", "induce", "indicate"], 3, "Indicate that = chỉ ra rằng."], ["City officials have ___ Harmon Avenue businesses that street repairs will be completed within 48 hours.", ["assured", "arranged", "disclosed", "committed"], 0, "Assure someone that = cam đoan với ai."], ["Swabian Motors will ___ its current name even after it merges with a rival company.", ["receive", "inquire", "grant", "retain"], 3, "Retain là giữ lại tên cũ."], ["Please ___ receipt of this document by signing and returning the enclosed form.", ["correspond", "cooperate", "acknowledge", "assent"], 2, "Acknowledge receipt là xác nhận đã nhận."], ["A number of unexpected obstacles are ___ the merger with the Boston Telecom Corporation from taking place.", ["withholding", "preventing", "interfering", "decreasing"], 1, "Prevent something from happening. Interfere cần with."]]], ["03 · Part 5", [], [["The entire sales team must meet the annual target ___ qualify for performance bonuses.", ["in order to", "instead of", "even if", "so that"], 0, "Chỉ mục đích trước động từ nguyên mẫu. So that cần mệnh đề."], ["Senior management has considered ___ a complete ban on the personal use of work computers.", ["institute", "instituted", "institution", "instituting"], 3, "Consider + V-ing, cân nhắc ban hành lệnh cấm."], ["The publisher's goal is ___ the daily circulation figure of 80,000 by next year.", ["to surpass", "surpassed", "surpass", "surpassing"], 0, "To V diễn đạt mục tiêu tương lai ở đây."], ["All employees of Future Styles Co. are looking forward to ___ their new designers.", ["meet", "met", "meeting", "have met"], 2, "To trong look forward to là giới từ."], ["___ additional audiobooks is part of the head librarian's plan to modernize the library's collections.", ["Purchases", "Purchasing", "Has purchased", "Will be purchasing"], 1, "Cụm V-ing làm chủ ngữ số ít."], ["Mercox Cosmetics hopes ___ its number one ranking in consumer growth by expanding its market in South Asia.", ["to defend", "defense", "defending", "defended"], 0, "Hope + to V."], ["If you wish to pay for this computer workshop by ___ your credit card, please contact Linda Wagner at 555-4236.", ["used", "using", "usage", "usable"], 1, "By + V-ing diễn tả cách thức."], ["National Bank officials announced that they have taken the necessary steps ___ another computer system failure.", ["prevented", "to prevent", "prevent", "were prevented"], 1, "Take steps to do = thực hiện biện pháp nhằm…"], ["The business consultant suggests ___ the merger plan carefully before negotiations begin.", ["review", "reviews", "reviewing", "reviewed"], 2, "Suggest reviewing là đề xuất xem xét."], ["It is important for companies ___ professional development opportunities in order to retain qualified staff.", ["offering", "offer", "to offer", "offered"], 2, "It is important for someone to do something."]]], ["03 · Part 6", ["July 7 · Dear Mr. Whitney,", "This letter serves to confirm that Naoko Sugimori (11) with Takana Motors. Ms. Sugimori has held the title of Systems Analyst for four years and earns a salary in the upper range for that post. (12)", "I will also testify to (13) high level of performance. (14) working with Takana Motors, Ms. Sugimori has demonstrated a strong work ethic and excellent business insight.", "If you have any further questions, please do not hesitate to contact me at 03-3092-8374.", "Sincerely, Jessica Krause, Engineering Program Director, Takana Motors"], [["11 · Naoko Sugimori ___ with Takana Motors.", ["had been employed", "will be employed", "is employed", "has employed"], 2, "Công việc hiện tại ở thể bị động."], ["12 · ___", ["Our new entry-level vehicle is also very popular.", "In addition, she earns an annual bonus that is higher than average.", "Likewise, she works well under pressure.", "I will be happy to offer her a position with our company."], 1, "Mạch văn đang nói về thu nhập nên tiếp tục bằng tiền thưởng."], ["13 · I will also testify to ___ high level of performance.", ["our", "its", "your", "her"], 3, "Thành tích của cô Sugimori."], ["14 · ___ working with Takana Motors, Ms. Sugimori has demonstrated a strong work ethic and excellent business insight.", ["While", "Whether", "Prior to", "As long as"], 0, "While + V-ing rút gọn mệnh đề chỉ thời gian cùng chủ ngữ."]]], ["03 · Part 7", ["Moving Sale! Cam & Cornelius is moving! We can't bring everything to our new location, so we are having a big inventory sale!", "April 22–27 · Open Mon.–Sat. 10 A.M.–8 P.M. · 25% off tables and chairs · 35% off sofas · 40% off bedding · 50% off kitchenware.", "Remember to visit us starting May 1 at our new place! Old Address: 1304 Darwin Street → New Address: 1425 Pitt Road", "April 17 · Product Inquiry · Dear Mr. Kwon,", "I saw your advertisement and was interested in purchasing some items for my new bakery. First, I would like approximately 75 white porcelain plates of all different sizes and shapes. Also, I will be needing 4 wooden tables and 16 wooden chairs. There should be four seats per table. The table measurements should be 76 centimeters in height, 152 centimeters in length, and 96 centimeters in width.", "If you have any of the requested products in stock, I can visit Cam & Cornelius on the first day of the sale to see the items in person. Thank you. Sincerely, Emily Mancini", "April 18 · RE: Product Inquiry · Dear Ms. Mancini,", "Thank you for choosing Cam & Cornelius. I have checked our inventory and listed all the dishware that meets your requirements.", "Rayna · 12 centimeters, square · 15 items", "Chelsea · 18 centimeters, round · 19 items", "Stephano · 46 centimeters long, 38 centimeters wide, rectangular · 23 items", "As for the tables and chairs, I do not have any that fit your requirements. I will set aside all the merchandise mentioned above. I look forward to seeing you at the store. Regards, Cornelius Kwon"], [["15. What will happen on Darwin Street?", ["A man will build new chairs.", "A store will have a sale.", "A new furniture shop will open.", "A delivery will be made to a bakery."], 1, "Đợt giảm giá diễn ra trước khi cửa hàng chuyển đi."], ["16. What is NOT mentioned as one of Ms. Mancini's requirements for tables?", ["Each one should be made of wood.", "Each one should seat four people.", "Each one should be 76 centimeters high.", "Each one should have a circular shape."], 3, "Không có yêu cầu về bàn tròn."], ["17. When will Ms. Mancini most likely go to Cam & Cornelius?", ["April 17", "April 18", "April 22", "April 27"], 2, "Ngày đầu của đợt giảm giá là 22 tháng 4."], ["18. In the second e-mail, “meets” is closest in meaning to ___.", ["greets", "fulfills", "purchases", "competes"], 1, "Meet requirements là đáp ứng yêu cầu."], ["19. What is true about the Rayna products in inventory?", ["They are white.", "There are many sizes.", "They are plastic.", "There are 23 available."], 0, "Danh sách đáp ứng yêu cầu đĩa sứ trắng. Rayna chỉ có 15 chiếc."]]]];const speech=[["Our support team agreed to undertake a review of the checkout system.", "Nhóm hỗ trợ của chúng tôi đồng ý đảm nhận việc rà soát hệ thống thanh toán."], ["We noticed that response times fluctuated during the day.", "Chúng tôi nhận thấy thời gian phản hồi dao động trong ngày."], ["Several customers had to wait a full minute to pay.", "Một số khách hàng phải đợi trọn một phút để thanh toán."], ["To alleviate the pressure on the server, I suggested saving product details in a local cache.", "Để giảm tải cho máy chủ, tôi đề xuất lưu thông tin sản phẩm vào bộ nhớ đệm cục bộ."], ["This change entailed updating our mobile app as well.", "Thay đổi này đòi hỏi cập nhật cả ứng dụng di động."], ["We decided not to omit any tests just to expedite delivery.", "Chúng tôi quyết định không bỏ qua bất kỳ bài kiểm thử nào chỉ để giao hàng nhanh hơn."], ["By testing early, we avoided incurring extra costs.", "Nhờ kiểm thử sớm, chúng tôi tránh được chi phí phát sinh."], ["Now we look forward to sharing the results with our client.", "Giờ chúng tôi mong được chia sẻ kết quả với khách hàng."]];const discussion=["What tasks does your job entail?", "Why might response times fluctuate?", "How can your team alleviate pressure on a busy server?", "What would you suggest doing before a release?", "Which details can you omit from a weekly report?", "How can you expedite delivery without skipping tests?", "What costs might you incur if the launch is late?", "What do you look forward to doing next month?"];
+
+ $("grammarGrid").innerHTML=grammar.map(([title,pattern,rule,...examples])=>{
+ let html='<article class="panel"><h3>'+esc(title)+'</h3><div class="formula">'+esc(pattern)+'</div><p>'+esc(rule)+'</p>';
+ for(let i=0;i<examples.length;i+=2)html+=example(examples.slice(i,i+2));
+ return html+'</article>'}).join("");
+ let qs;
+ groups.forEach(([name,,questions],i)=>$("paper").add(new Option(name+" · "+questions.length+" câu",i)));
+ function choose(){
+ stopAudio();
+ const [,parts,questions]=groups[$("paper").selectedIndex];qs=questions;
+ $("passage").innerHTML=parts.map(s=>'<p lang="en">'+esc(s)+' '+audioButton(s)+'</p>').join("");
+ renderQuiz()}
+ $("paper").onchange=choose;
+ function renderQuiz(){$("quizQuestions").innerHTML=qs.map((q,i)=>'<article class="question"><fieldset><legend lang="en">'+(i+1)+'. '+esc(q[0])+'</legend>'+q[1].map((o,j)=>'<label class="choice"><input type="radio" name="q'+i+'" value="'+j+'" required><span lang="en">'+String.fromCharCode(65+j)+'. '+esc(o)+'</span></label>').join("")+'</fieldset><div class="feedback" id="feedback'+i+'" aria-live="polite"></div></article>').join("");$("score").textContent="";$("quizForm").querySelector('[type="submit"]').disabled=false}
+$("quizForm").onsubmit=e=>{e.preventDefault();let form=new FormData(e.target),n=0;qs.forEach((q,i)=>{let ok=Number(form.get("q"+i))===q[2];if(ok)n++;let sentence=q[0].replace(/^\d+\s*[·.]\s*/,"").replace("___",q[1][q[2]]);if(!q[0].includes("___")&&q[0].length<10)sentence=q[0];$("feedback"+i).innerHTML='<div class="'+(ok?"correct":"incorrect")+'">'+(ok?"✓ Chính xác":"✗ Đáp án: "+esc(q[1][q[2]]))+'</div><div>'+esc(q[3])+'</div><div lang="en" style="margin-top:5px">'+esc(sentence)+' '+audioButton(sentence)+'</div>'});$("score").textContent="Kết quả: "+n+"/"+qs.length;$("quizForm").querySelectorAll("input").forEach(x=>x.disabled=true);$("quizForm").querySelector('[type="submit"]').disabled=true};$("quizReset").onclick=renderQuiz;
+const translations=words.map(w=>[w[7][1],w[7][0]]);
+$("translationList").innerHTML=translations.map((t,i)=>'<article class="panel trans"><label for="trans'+i+'"><b>'+(i+1)+'. '+esc(t[0])+'</b></label><textarea id="trans'+i+'" placeholder="Viết câu tiếng Anh của bạn…"></textarea><details class="answer"><summary>Đáp án tham khảo</summary><p lang="en">'+esc(t[1])+'</p>'+audioButton(t[1])+'</details></article>').join("");$("showAll").onclick=()=>{let ds=[...$("translationList").querySelectorAll("details")],show=!ds.every(d=>d.open);ds.forEach(d=>d.open=show);$("showAll").textContent=show?"Ẩn tất cả đáp án":"Hiện tất cả đáp án"};
+ $("reading").innerHTML=speech.map(pair=>example(pair)).join("");
+ $("readAll").onclick=()=>speak(speech.map(pair=>pair[0]).join(" "));
+ window.addEventListener("pagehide",stopAudio);
+ $("discussion").innerHTML=discussion.map(q=>'<li lang="en">'+esc(q)+' '+audioButton(q)+'</li>').join("");
+renderWords();renderFlash();choose();
+const notes=[
+  [
+    "Nghiên cứu và công việc",
+    [
+      [
+        "conduct a study / undertake a study",
+        "thực hiện một nghiên cứu",
+        [
+          "We plan to [conduct a study] on why users leave the checkout page.",
+          "Chúng tôi dự định nghiên cứu lý do người dùng rời trang thanh toán."
+        ],
+        [
+          "The university agreed to [undertake a study] of local traffic.",
+          "Trường đại học đồng ý thực hiện một nghiên cứu về giao thông địa phương."
+        ]
+      ],
+      [
+        "compile",
+        "tổng hợp",
+        [
+          "Could you [compile] the survey results into a short report?",
+          "Bạn có thể tổng hợp kết quả khảo sát thành một báo cáo ngắn không?"
+        ]
+      ],
+      [
+        "via",
+        "thông qua",
+        [
+          "Please send the signed contract [via] email.",
+          "Vui lòng gửi hợp đồng đã ký qua email."
+        ]
+      ],
+      [
+        "upon receipt of",
+        "ngay khi nhận",
+        [
+          "We will ship your order [upon receipt of] payment.",
+          "Chúng tôi sẽ gửi hàng ngay khi nhận được tiền thanh toán."
+        ]
+      ],
+      [
+        "alleviate / ease / relieve",
+        "làm dịu, giảm bớt",
+        [
+          "Clear instructions can [alleviate] customers’ concerns about the new system.",
+          "Hướng dẫn rõ ràng có thể làm dịu lo ngại của khách hàng về hệ thống mới."
+        ],
+        [
+          "We hired two assistants to [ease] the workload.",
+          "Chúng tôi thuê hai trợ lý để giảm bớt khối lượng công việc."
+        ],
+        [
+          "Short breaks help [relieve] stress during busy days.",
+          "Những giờ nghỉ ngắn giúp giảm căng thẳng vào những ngày bận rộn."
+        ]
+      ],
+      [
+        "decline",
+        "suy giảm hoặc từ chối",
+        [
+          "Sales usually [decline] after the holidays.",
+          "Doanh số thường giảm sau kỳ nghỉ lễ."
+        ],
+        [
+          "I had to [decline] the invitation because I was traveling.",
+          "Tôi phải từ chối lời mời vì đang đi công tác."
+        ]
+      ],
+      [
+        "incur a fee",
+        "chịu phí",
+        [
+          "You may [incur a fee] if you cancel after noon.",
+          "Bạn có thể phải chịu phí nếu hủy sau buổi trưa."
+        ]
+      ],
+      [
+        "charge a fee",
+        "thu phí",
+        [
+          "Does the bank [charge a fee] for international transfers?",
+          "Ngân hàng có thu phí chuyển tiền quốc tế không?"
+        ]
+      ],
+      [
+        "review 50 words",
+        "ôn 50 từ (lời nhắc của người học)",
+        [
+          "I plan to [review 50 words] before Friday’s test.",
+          "Tôi dự định ôn 50 từ trước bài kiểm tra thứ Sáu."
+        ]
+      ]
+    ]
+  ],
+  [
+    "Động từ trong bài ETS",
+    [
+      [
+        "concede",
+        "thừa nhận, nhượng bộ",
+        [
+          "I have to [concede] that your solution is faster.",
+          "Tôi phải thừa nhận rằng giải pháp của bạn nhanh hơn."
+        ]
+      ],
+      [
+        "acknowledge",
+        "xác nhận",
+        [
+          "Please [acknowledge] receipt of the updated invoice.",
+          "Vui lòng xác nhận đã nhận hóa đơn cập nhật."
+        ]
+      ],
+      [
+        "intensify",
+        "tăng cường",
+        [
+          "Competition may [intensify] when the new store opens.",
+          "Cạnh tranh có thể gay gắt hơn khi cửa hàng mới khai trương."
+        ]
+      ],
+      [
+        "impede / obstruct",
+        "cản trở",
+        [
+          "Slow approvals can [impede] progress on the project.",
+          "Việc phê duyệt chậm có thể cản trở tiến độ dự án."
+        ],
+        [
+          "Please move the boxes so they don’t [obstruct] the exit.",
+          "Vui lòng chuyển các thùng đi để chúng không chắn lối ra."
+        ]
+      ],
+      [
+        "indulge in",
+        "tự thưởng, tận hưởng",
+        [
+          "After a busy week, I like to [indulge in] a long lunch.",
+          "Sau một tuần bận rộn, tôi thích tự thưởng cho mình một bữa trưa thong thả."
+        ]
+      ],
+      [
+        "interpret",
+        "diễn giải, phiên dịch",
+        [
+          "How should we [interpret] these survey results?",
+          "Chúng ta nên diễn giải kết quả khảo sát này như thế nào?"
+        ],
+        [
+          "Can you [interpret] for our guests during the meeting?",
+          "Bạn có thể phiên dịch cho khách trong cuộc họp không?"
+        ]
+      ],
+      [
+        "induce",
+        "gây ra",
+        [
+          "A large discount may [induce] customers to buy more than they need.",
+          "Mức giảm giá lớn có thể khiến khách mua nhiều hơn nhu cầu."
+        ]
+      ],
+      [
+        "indicate",
+        "chỉ ra",
+        [
+          "The red lights [indicate] that the server is offline.",
+          "Đèn đỏ cho biết máy chủ đang ngoại tuyến."
+        ]
+      ],
+      [
+        "assent to",
+        "đồng ý",
+        [
+          "Both parties must [assent to] the revised terms.",
+          "Cả hai bên phải đồng ý với các điều khoản đã sửa đổi."
+        ]
+      ],
+      [
+        "withhold",
+        "giữ lại, khấu trừ",
+        [
+          "We may [withhold] payment until the repairs are complete.",
+          "Chúng tôi có thể tạm giữ khoản thanh toán đến khi sửa chữa xong."
+        ]
+      ],
+      [
+        "interfere with",
+        "can thiệp, cản trở",
+        [
+          "Background noise can [interfere with] voice recognition.",
+          "Tiếng ồn xung quanh có thể ảnh hưởng đến khả năng nhận dạng giọng nói."
+        ]
+      ]
+    ]
+  ],
+  [
+    "Kinh doanh và thanh toán",
+    [
+      [
+        "rival",
+        "đối thủ, cạnh tranh với",
+        [
+          "Our main [rival] has just opened a branch nearby.",
+          "Đối thủ chính của chúng tôi vừa mở một chi nhánh gần đây."
+        ],
+        [
+          "Our online sales now [rival] our in-store sales.",
+          "Doanh số trực tuyến của chúng tôi giờ đã ngang ngửa doanh số tại cửa hàng."
+        ]
+      ],
+      [
+        "unexpected obstacle",
+        "trở ngại bất ngờ",
+        [
+          "A power outage was an [unexpected obstacle] during the product launch.",
+          "Mất điện là một trở ngại bất ngờ trong buổi ra mắt sản phẩm."
+        ]
+      ],
+      [
+        "official",
+        "quan chức, chính thức",
+        [
+          "A city [official] inspected the building yesterday.",
+          "Một quan chức thành phố đã kiểm tra tòa nhà hôm qua."
+        ],
+        [
+          "We are waiting for the [official] announcement.",
+          "Chúng tôi đang chờ thông báo chính thức."
+        ]
+      ],
+      [
+        "entire",
+        "toàn bộ",
+        [
+          "The [entire] team attended the training session.",
+          "Cả nhóm đã tham dự buổi đào tạo."
+        ]
+      ],
+      [
+        "institute a ban",
+        "ban hành lệnh cấm",
+        [
+          "The company plans to [institute a ban] on smoking indoors.",
+          "Công ty dự định ban hành lệnh cấm hút thuốc trong nhà."
+        ]
+      ],
+      [
+        "surpass / exceed",
+        "vượt",
+        [
+          "We expect sales to [surpass] last year’s total.",
+          "Chúng tôi kỳ vọng doanh số sẽ vượt tổng doanh số năm ngoái."
+        ],
+        [
+          "Please make sure the costs do not [exceed] our budget.",
+          "Vui lòng đảm bảo chi phí không vượt ngân sách."
+        ]
+      ],
+      [
+        "purchase",
+        "mua",
+        [
+          "We need to [purchase] three laptops for the new hires.",
+          "Chúng tôi cần mua ba máy tính xách tay cho nhân viên mới."
+        ]
+      ],
+      [
+        "consumer growth",
+        "tăng trưởng số người tiêu dùng",
+        [
+          "The report shows strong [consumer growth] in the mobile payments market.",
+          "Báo cáo cho thấy số người dùng dịch vụ thanh toán di động tăng mạnh."
+        ]
+      ],
+      [
+        "pay for",
+        "trả tiền cho",
+        [
+          "Can I [pay for] the workshop by credit card?",
+          "Tôi có thể trả phí hội thảo bằng thẻ tín dụng không?"
+        ]
+      ],
+      [
+        "pay off",
+        "trả hết nợ, đem lại kết quả",
+        [
+          "We hope to [pay off] the loan by December.",
+          "Chúng tôi hy vọng trả hết khoản vay trước tháng 12."
+        ],
+        [
+          "All those hours of practice will [pay off] during the presentation.",
+          "Những giờ luyện tập đó sẽ mang lại kết quả khi thuyết trình."
+        ]
+      ],
+      [
+        "failure",
+        "sự cố, thất bại",
+        [
+          "A network [failure] delayed the online meeting.",
+          "Sự cố mạng khiến cuộc họp trực tuyến bị hoãn."
+        ]
+      ],
+      [
+        "negotiation",
+        "thương lượng",
+        [
+          "The final price is still open to [negotiation].",
+          "Giá cuối cùng vẫn có thể thương lượng."
+        ]
+      ]
+    ]
+  ],
+  [
+    "Thư xác nhận công việc",
+    [
+      [
+        "testify to",
+        "xác nhận, làm chứng",
+        [
+          "I can [testify to] her ability to manage a large team.",
+          "Tôi có thể xác nhận năng lực quản lý một nhóm lớn của cô ấy."
+        ]
+      ],
+      [
+        "demonstrate",
+        "chứng minh",
+        [
+          "Could you [demonstrate] how the new scanner works?",
+          "Bạn có thể trình bày cách máy quét mới hoạt động không?"
+        ]
+      ],
+      [
+        "work ethic",
+        "đạo đức làm việc",
+        [
+          "His strong [work ethic] sets an example for new employees.",
+          "Tinh thần làm việc nghiêm túc của anh ấy là tấm gương cho nhân viên mới."
+        ]
+      ],
+      [
+        "insight",
+        "sự am hiểu",
+        [
+          "The interviews gave us [insight] into how customers use the app.",
+          "Các cuộc phỏng vấn giúp chúng tôi hiểu sâu hơn cách khách hàng dùng ứng dụng."
+        ]
+      ],
+      [
+        "pressure",
+        "áp lực",
+        [
+          "She stays calm under [pressure].",
+          "Cô ấy vẫn bình tĩnh khi chịu áp lực."
+        ]
+      ],
+      [
+        "likewise",
+        "tương tự",
+        [
+          "The sales team cut costs, and our department did [likewise].",
+          "Nhóm bán hàng đã cắt giảm chi phí và phòng chúng tôi cũng làm như vậy."
+        ]
+      ],
+      [
+        "serve to",
+        "có tác dụng",
+        [
+          "These weekly meetings [serve to] keep everyone informed.",
+          "Các cuộc họp hằng tuần này giúp mọi người nắm được thông tin."
+        ]
+      ],
+      [
+        "earn a salary",
+        "nhận lương",
+        [
+          "Our trainees [earn a salary] while they learn on the job.",
+          "Các học viên của chúng tôi được trả lương trong thời gian học việc."
+        ]
+      ],
+      [
+        "hold the title of",
+        "giữ chức danh",
+        [
+          "I [hold the title of] senior analyst at a software company.",
+          "Tôi giữ chức danh chuyên viên phân tích cấp cao tại một công ty phần mềm."
+        ]
+      ],
+      [
+        "further",
+        "thêm",
+        [
+          "Please contact our support team for [further] details.",
+          "Vui lòng liên hệ nhóm hỗ trợ để biết thêm chi tiết."
+        ]
+      ],
+      [
+        "hesitate",
+        "do dự",
+        [
+          "Please don’t [hesitate] to ask for help.",
+          "Bạn cứ mạnh dạn nhờ hỗ trợ."
+        ]
+      ],
+      [
+        "as long as",
+        "miễn là",
+        [
+          "You can work remotely [as long as] you attend the daily meeting.",
+          "Bạn có thể làm việc từ xa miễn là tham dự cuộc họp hằng ngày."
+        ]
+      ],
+      [
+        "whether … or",
+        "liệu … hay",
+        [
+          "We need to decide [whether] to repair the printer [or] replace it.",
+          "Chúng ta cần quyết định nên sửa máy in hay thay máy mới."
+        ]
+      ],
+      [
+        "prior to",
+        "trước",
+        [
+          "Please back up your files [prior to] the upgrade.",
+          "Vui lòng sao lưu các tệp trước khi nâng cấp."
+        ]
+      ],
+      [
+        "any further questions",
+        "bất kỳ câu hỏi nào khác",
+        [
+          "Do you have [any further questions] about the contract?",
+          "Bạn còn câu hỏi nào về hợp đồng không?"
+        ]
+      ]
+    ]
+  ],
+  [
+    "Mua hàng và kho hàng",
+    [
+      [
+        "bedding",
+        "đồ dùng giường ngủ",
+        [
+          "The hotel orders fresh [bedding] for every room.",
+          "Khách sạn đặt bộ chăn ga mới cho từng phòng."
+        ]
+      ],
+      [
+        "approximately",
+        "xấp xỉ",
+        [
+          "Delivery takes [approximately] three business days.",
+          "Thời gian giao hàng khoảng ba ngày làm việc."
+        ]
+      ],
+      [
+        "porcelain plate",
+        "đĩa sứ",
+        [
+          "One [porcelain plate] broke during shipping.",
+          "Một chiếc đĩa sứ bị vỡ trong quá trình vận chuyển."
+        ]
+      ],
+      [
+        "measurement",
+        "số đo",
+        [
+          "Please check each [measurement] before ordering the shelves.",
+          "Vui lòng kiểm tra từng số đo trước khi đặt kệ."
+        ]
+      ],
+      [
+        "dishware",
+        "bát đĩa",
+        [
+          "The restaurant needs new [dishware] for the outdoor dining area.",
+          "Nhà hàng cần bát đĩa mới cho khu ăn uống ngoài trời."
+        ]
+      ],
+      [
+        "inventory",
+        "hàng tồn kho",
+        [
+          "We check our [inventory] every Friday.",
+          "Chúng tôi kiểm tra hàng tồn kho vào mỗi thứ Sáu."
+        ]
+      ],
+      [
+        "in stock",
+        "còn hàng",
+        [
+          "Do you have this model [in stock]?",
+          "Mẫu này bên bạn còn hàng không?"
+        ]
+      ],
+      [
+        "set aside",
+        "để riêng",
+        [
+          "Could you [set aside] four chairs for our guests?",
+          "Bạn có thể dành riêng bốn ghế cho khách của chúng tôi không?"
+        ]
+      ]
+    ]
+  ]
+];
+
+const noteIcon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6M19 5q7 7 0 14"/></svg>';
+const noteKey=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');
+const noteCount=notes.reduce((n,[,rows])=>n+rows.length,0);
+$('noteTotal').textContent=noteCount+' mục';
+notes.forEach(([title],i)=>$('noteGroup').add(new Option(title,i)));
+function noteExample([marked,vi]){
+  const en=marked.replace(/[\[\]]/g,'');
+  const content=esc(marked).replaceAll('[','<strong>').replaceAll(']','</strong>');
+  return '<dd class="note-example"><span lang="en">'+content+'</span><span class="translation">'+esc(vi)+'</span>'+
+    '<button type="button" class="sound" data-say="'+esc(en)+'" aria-label="Nghe câu: '+esc(en)+'">'+noteIcon+'</button></dd>';
+}
+function renderNotes(){
+  const query=noteKey($('noteSearch').value.trim()),group=$('noteGroup').value;
+  let count=0;
+  $('noteList').innerHTML=notes.map(([title,rows],i)=>{
+    if(group!=='' && Number(group)!==i)return '';
+    const matches=rows.filter(row=>noteKey(row.flat().join(' ').replace(/[\[\]]/g,'')).includes(query));
+    if(!matches.length)return '';
+    count+=matches.length;
+    return '<section><h3>'+esc(title)+'<small>'+matches.length+' mục</small></h3><dl>'+matches.map(([term,meaning,...examples])=>{
+      const speech=term.replace(/ *\([^)]*\)/g,'').replaceAll(' / ','. ').replaceAll(' + ',' plus ');
+      return '<div><dt lang="en">'+esc(term)+'<button type="button" class="sound" data-say="'+esc(speech)+'" aria-label="Nghe '+esc(term)+'">'+noteIcon+'</button></dt><dd>'+esc(meaning)+'</dd>'+examples.map(noteExample).join('')+'</div>';
+    }).join('')+'</dl></section>';
+  }).join('')||'<p>Không tìm thấy ghi chú. Hãy thử từ khác hoặc chọn tất cả chủ đề.</p>';
+  $('noteStatus').textContent=count+' / '+noteCount+' mục';
+}
+$('noteSearch').oninput=renderNotes;
+$('noteGroup').onchange=renderNotes;
+renderNotes();
+</script>
+</body>
+</html>
