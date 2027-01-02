@@ -10,8 +10,15 @@ Target proficiency: **B1–B2**.
 
 Primary objectives: Vocabulary, Grammar, Speaking, Listening, and practical English for the workplace.
 
+## Grammar-only lessons
+
+For Unit 05 and any lesson explicitly requested as a grammar-only lesson, follow the format of `articles-a-an-the.html`. This format overrides the full-unit requirements below for unrelated sections. Use an overview with a brief link to prior learning, side-by-side examples, a decision diagram and an interactive selector. Organize the other tabs by grammar choice, then include focused practice and sentence translation with explanations. Keep example audio. Omit vocabulary lists, vocabulary illustrations, flashcards, word search, learned-word tracking and separate speaking or listening sections. Keep the full-unit format for other lessons.
+
+Unit 05 focuses on when to add -s or -es to a present simple verb and when to keep the base form. Cover spelling changes such as -y to -ies and relevant exceptions within those rules.
+
 # 1. Source Material
 
+- Before drafting a new unit, review the preceding lesson and relevant earlier units. Open the new lesson with a short Vietnamese analysis of selected earlier examples, explaining what learners already know and how it leads to the new topic. Identify the source unit and distinguish new variations from the original sentences.
 - Extract all vocabulary, grammar, examples, exercises, and relevant handwritten notes from the provided materials.
 - Preserve the original lesson content and example sentences.
 - Correct inaccurate translations, grammatical errors, or phonetic transcriptions.

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark">
+<title>Bài 5 · Thêm -s, -es hay giữ nguyên động từ?</title>
+<style>
+:root{--bg:#f5f5f0;--panel:#fff;--ink:#163133;--muted:#566b6c;--line:#dbe4df;--accent:#11685e;--soft:#e5f2ed;--gold:#a76314;--goldbg:#fff1da;--bad:#ab3340;--ok:#176b45;--shadow:0 6px 20px #173b3610}
+@media(prefers-color-scheme:dark){:root{--bg:#121c23;--panel:#1b2932;--ink:#edf6f6;--muted:#acbfc8;--line:#394b54;--accent:#a2e1d0;--soft:#26433e;--gold:#ffd28b;--goldbg:#493b28;--bad:#ffacb5;--ok:#a2dfb6;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.62 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #e7ab43;outline-offset:3px}header{background:#153d3b;color:#fff;padding:36px max(20px,calc((100% - 1050px)/2));display:flex;align-items:end;justify-content:space-between;gap:20px}header h1{font-size:clamp(28px,5vw,42px);letter-spacing:-.045em;line-height:1.12;margin:7px 0}header p{margin:0;color:#d2e7e1}header .meta{font-size:13px;white-space:nowrap;color:#c7e4dc}nav{position:sticky;top:0;z-index:4;background:var(--panel);border-bottom:1px solid var(--line);display:flex;overflow:auto;gap:5px;padding:9px max(10px,calc((100% - 1050px)/2))}nav button{border:0;border-radius:7px;color:var(--muted);background:transparent;padding:9px 14px;white-space:nowrap;font-weight:650}nav button.active{color:var(--accent);background:var(--soft)}main{max-width:1050px;margin:auto;padding:22px 16px 70px}.view[hidden],[hidden]{display:none!important}h2{font-size:25px;line-height:1.25;letter-spacing:-.025em;margin:0 0 12px}h3{font-size:19px;line-height:1.3;margin:0 0 9px}p{margin:8px 0}.muted{color:var(--muted)}.small{font-size:13px}.panel,.rule,.question{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px;box-shadow:var(--shadow)}.stack{display:grid;gap:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.tri{grid-template-columns:repeat(3,minmax(0,1fr))}.lead{color:var(--muted);margin-bottom:16px}.key{background:var(--soft);color:var(--accent);border-radius:8px;font-weight:650;padding:10px 13px}.ex{border-left:3px solid var(--line);margin-top:12px;padding:3px 0 3px 12px}.ex .en{font-weight:570}.ex .vi{color:var(--muted);font-size:14px;margin:3px 0 5px}.ex strong{color:var(--accent)}.btn,.sound{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:9px 13px;font-weight:650}.sound{color:var(--accent);font-size:13px;padding:5px 9px}.primary{background:var(--accent);color:var(--panel);border-color:var(--accent)}.actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.big{font-size:31px;font-weight:750;letter-spacing:-.05em;color:var(--accent)}.tag{font-size:12px;background:var(--soft);color:var(--accent);border-radius:6px;padding:4px 8px;display:inline-block}.tip{border-left:3px solid var(--gold);background:var(--goldbg);padding:12px;border-radius:5px;color:var(--ink);font-size:14px}.spaced{margin-top:24px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{color:var(--muted)}.soundbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 19px}.soundbar select,select,textarea{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 10px}.question{margin:11px 0}.choice{display:flex;gap:9px;align-items:center;padding:9px 11px;border:1px solid var(--line);border-radius:8px;cursor:pointer;margin:5px 0}.choice:has(input:checked){background:var(--soft);border-color:var(--accent)}.question fieldset{border:0;padding:0;margin:0}.question legend{font-weight:650;padding:0;margin-bottom:9px}.correct{color:var(--ok)}.incorrect{color:var(--bad)}.feedback{font-size:14px;margin-top:10px}.progress{height:8px;background:var(--line);border-radius:30px;overflow:hidden}.progress div{height:100%;background:var(--accent)}.scoreboard{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0}.choicegrid{display:grid;grid-template-columns:1fr 1fr;gap:4px 9px}.question .actions{margin-top:8px}textarea{width:100%;min-height:70px;resize:vertical;margin-top:8px}details{margin-top:9px;background:var(--soft);border-radius:8px;padding:9px}summary{cursor:pointer;color:var(--accent);font-weight:650}.audiostatus{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 24px #0002;padding:9px 13px;max-width:95vw;z-index:8;display:flex;align-items:center;gap:12px;border-radius:10px;font-size:13px}.diagram{display:grid;max-width:720px;margin:16px auto;gap:10px;text-align:center}.diagram .node{border-radius:9px;border:1px solid var(--line);padding:12px;background:var(--soft)}.diagram .branch{display:grid;grid-template-columns:1fr 1fr;gap:12px}.diagram .arrow{color:var(--muted);font-size:13px;margin-bottom:4px}.diagram .result{font-size:20px;font-weight:750;color:var(--accent)}.decision select{width:100%;margin-top:5px}.decision label{display:block;margin:10px 0;font-weight:600}.decision-output{margin-top:14px;padding:14px;background:var(--soft);border-radius:9px}.decision-output strong{font-size:24px;color:var(--accent)}.rule ul{padding-left:20px;margin:7px 0}.chip{display:inline-block;padding:3px 7px;border-radius:6px;background:var(--soft);color:var(--accent);font-weight:650}.badchip{color:var(--bad)}@media(max-width:700px){header{padding:24px 15px;align-items:start}header .meta{font-size:12px}main{padding:18px 12px 65px}.grid,.tri{grid-template-columns:1fr}.panel,.rule,.question{padding:15px}.choicegrid{grid-template-columns:1fr}.soundbar{align-items:start}nav button{padding:9px 11px}.diagram .branch{gap:6px}}@media print{nav,.soundbar,.sound,.btn,.audiostatus{display:none!important}.view[hidden]{display:block!important}.panel,.rule,.question{box-shadow:none;break-inside:avoid}.grid{display:block}.grid>*{margin-bottom:10px}}
+header a{text-underline-offset:4px}
+header a:focus-visible,summary:focus-visible{outline:3px solid #e7ab43;outline-offset:3px}
+.view{scroll-margin-top:100px}
+.view,.panel,.rule,fieldset,select{min-width:0}
+.panel,.rule,td,th{overflow-wrap:anywhere}
+.tri .panel{display:flex;flex-direction:column}
+.tri .key{margin-top:auto;font-size:18px}
+.tri .key strong,.ex strong{text-decoration:underline;text-underline-offset:3px}
+.decision-output .en{font-size:22px}
+.decision-output b{color:var(--accent)}
+.between{justify-content:space-between}
+.lead b{color:var(--ink)}
+.diagram>.branch{grid-template-columns:1fr 2fr}
+@media(max-width:700px){
+  header{flex-direction:column-reverse;gap:10px}
+  nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;padding:6px}
+  nav button{grid-column:span 2;padding:7px 1px;font-size:clamp(12px,3.75vw,15px)}
+  nav button:nth-last-child(-n+2){grid-column:span 3}
+  .diagram>.branch{grid-template-columns:1fr}
+  .diagram .node{padding:9px}
+  .diagram .result{font-size:17px}
+  .tablewrap table{table-layout:fixed}
+  td,th{padding:7px 4px;font-size:13px}
+  th:last-child{width:40%}
+}
+</style>
+</head>
+<body>
+<header>
+  <div><div class="meta">BÀI 5 · GRAMMAR · B1–B2</div>
+    <h1>-s, -es hay giữ nguyên?</h1>
+    <p>Cách chia động từ thường ở thì hiện tại đơn</p>
+  </div>
+  <a class="meta" href="index.html">← Danh sách bài học</a>
+</header>
+<nav aria-label="Nội dung">
+  <button data-tab="overview" class="active" aria-current="page">Tổng quan</button>
+  <button data-tab="endings">Thêm -s / -es</button>
+  <button data-tab="base">Giữ nguyên</button>
+  <button data-tab="practice">Bài tập</button>
+  <button data-tab="writing">Dịch câu</button>
+</nav>
+<main>
+<div class="soundbar"><span class="small muted">🔊 Nghe ngay trong trang · Google TTS ưu tiên, giọng thiết bị dự phòng.</span><div class="actions"><select id="mode" aria-label="Nguồn phát âm"><option value="g">Google TTS</option><option value="b">Giọng thiết bị</option></select><select id="rate" aria-label="Tốc độ đọc"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select></div></div>
+<section id="overview" class="view">
+  <h2>Quy tắc cốt lõi</h2>
+  <p class="lead">Ở bài 4, bạn đã gặp <i lang="en">She does not know him.</i> <button type="button" class="sound" data-say="She does not know him." aria-label="Nghe câu She does not know him.">🔊 Nghe</button> Trong câu này, <b>does</b> đã chia theo <i>she</i> nên <b>know</b> giữ nguyên. Đổi sang khẳng định, chính <b>know</b> nhận đuôi <b>-s</b>.</p>
+  <div class="grid tri">
+    <article class="panel">
+      <div class="big">Thêm -s</div>
+      <p>Với <b>he, she, it</b> hoặc tên một người, đa số động từ chỉ thêm <b>-s</b>.</p>
+      <div class="key" lang="en">know → know<strong>s</strong></div>
+      <div data-example="knows"></div>
+    </article>
+    <article class="panel">
+      <div class="big">Thêm -es</div>
+      <p>Vẫn là <b>she</b>, nhưng <i>fix</i> kết thúc bằng <b>-x</b> nên thêm <b>-es</b>.</p>
+      <div class="key" lang="en">fix → fix<strong>es</strong></div>
+      <div data-example="fixes"></div>
+    </article>
+    <article class="panel">
+      <div class="big">Giữ nguyên</div>
+      <p>Với <b>I, you, we, they</b> hoặc chủ ngữ số nhiều, dùng dạng gốc.</p>
+      <div class="key" lang="en">fix → fix</div>
+      <div data-example="fix"></div>
+    </article>
+  </div>
+  <div class="panel spaced">
+    <h3>Sơ đồ chọn dạng động từ</h3>
+    <div class="diagram">
+      <div class="node"><b>Động từ cần chia có đi sau trợ động từ do/does (kể cả phủ định) hoặc can, should, must… không?</b></div>
+      <div class="branch">
+        <div><div class="arrow">↓ Có</div><div class="node"><div class="result">Giữ nguyên</div>doesn’t fix · can fix</div></div>
+        <div>
+          <div class="arrow">↓ Không</div>
+          <div class="node"><b>Chủ ngữ là ngôi thứ ba số ít?</b><br>he, she, it, Mai, the app…</div>
+          <div class="branch">
+            <div><div class="arrow">↓ Có</div><div class="node"><div class="result">Chia động từ</div>works · fixes · studies</div></div>
+            <div><div class="arrow">↓ Không</div><div class="node"><div class="result">Giữ nguyên</div>work · fix · study</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="tip">Áp dụng cho động từ thường ở hiện tại đơn. Động từ <i>be</i> có ba dạng riêng là <i>am, is, are</i>.</p>
+  </div>
+  <div class="grid spaced">
+    <div class="panel decision">
+      <h3>Thử đổi câu</h3>
+      <p>Đổi <i>She</i> thành <i>They</i>, rồi thử câu phủ định và câu hỏi. Động từ nào thay đổi?</p>
+      <label>Chủ ngữ<select id="subject"></select></label>
+      <label>Động từ<select id="verb"></select></label>
+      <label>Kiểu câu<select id="form">
+        <option>Khẳng định</option><option>Phủ định</option><option>Câu hỏi có / không</option><option>Với can</option><option>Với never</option>
+      </select></label>
+      <div class="decision-output" id="decisionOutput" role="status"></div>
+    </div>
+    <div class="panel">
+      <h3>Từ bài 4 đến bài 5</h3>
+      <p>Giữ cùng chủ ngữ <i>she</i> và động từ <i>know</i>. Hãy tìm từ mang dấu hiệu ngôi thứ ba số ít trong mỗi câu.</p>
+      <div data-example="negative"></div>
+      <div data-example="knows"></div>
+      <div data-example="question"></div>
+      <p class="tip">Chỉ chia một lần. Nếu đã có <b>does</b>, dùng <b>know</b>. Tránh viết <s>does not knows</s> hoặc <s>Does she knows…?</s></p>
+    </div>
+  </div>
+</section>
+<section id="endings" class="view" hidden>
+  <h2>Khi nào thêm -s hoặc -es?</h2>
+  <p class="lead">Khi động từ thường tự chia ở hiện tại đơn và chủ ngữ là ngôi thứ ba số ít, hãy nhìn đuôi của từ gốc để chọn cách viết.</p>
+  <div class="grid" id="endingRules"></div>
+  <div class="panel spaced">
+    <h3>Tìm đúng chủ ngữ</h3>
+    <p>Đừng chỉ nhìn danh từ gần động từ nhất. Hãy tìm người, vật hoặc hoạt động được nói đến.</p>
+    <div data-example="list"></div>
+    <p><b>List</b> là một danh sách. <i>Of bugs</i> chỉ giải thích danh sách đó gồm những gì.</p>
+    <div data-example="testing"></div>
+    <p>Ở bài 3, cả cụm <i>Testing early</i> chỉ một hoạt động nên <b>save</b> thêm <b>-s</b>.</p>
+    <div data-example="never"></div>
+    <p><b>Never</b> là trạng từ. Dù câu có nghĩa phủ định, động từ vẫn chia theo <i>she</i>.</p>
+  </div>
+</section>
+<section id="base" class="view" hidden>
+  <h2>Khi nào giữ nguyên động từ?</h2>
+  <p class="lead">Dạng gốc là dạng bạn thấy trong từ điển, như <b>work</b>, <b>fix</b> và <b>study</b>. Hãy so sánh các cặp câu dưới đây.</p>
+  <div class="grid" id="baseRules"></div>
+  <div class="panel spaced">
+    <h3>Những lỗi thường gặp</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Cách viết sai</th><th>Cách sửa</th><th>Vì sao?</th></tr></thead>
+      <tbody id="mistakes"></tbody>
+    </table></div>
+  </div>
+</section>
+<section id="practice" class="view" hidden><h2>Bài tập · Chọn dạng động từ</h2><p class="lead">Hoàn thành 20 câu ở thì hiện tại đơn. Nộp bài để xem điểm, nghe câu đúng và đọc giải thích.</p><div class="scoreboard"><span id="answered" class="muted">0/20 đã chọn</span><strong id="result" role="status"></strong></div><div class="progress"><div id="progress" style="width:0%"></div></div><form id="quiz"><div id="questions"></div><div class="actions"><button class="btn primary" type="submit" id="submitQuiz">Nộp bài</button><button class="btn" type="button" id="resetQuiz">Làm lại</button></div></form></section>
+<section id="writing" class="view" hidden><h2>Dịch câu · Chia động từ ở hiện tại đơn</h2><p class="lead">Tự viết câu tiếng Anh trước, sau đó mở đáp án tham khảo để kiểm tra khi nào cần thêm đuôi và khi nào giữ nguyên động từ.</p><div class="stack" id="translations"></div><div class="actions spaced"><button class="btn" id="showAll">Hiện tất cả đáp án</button></div></section>
+</main>
+<div class="audiostatus" id="status" role="status" hidden><span id="message"></span><button class="btn" id="stop">Dừng</button></div>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function sound(text,label="Nghe"){return '<button type="button" class="sound" data-say="'+esc(text)+'" aria-label="Nghe: '+esc(text)+'">🔊 '+label+'</button>'}
+function ex(en,vi){
+  const plain=en.replace(/[\[\]]/g,"");
+  const marked=esc(en).replace(/\[([^\]]+)\]/g,"<strong>$1</strong>");
+  return '<div class="ex"><div class="en" lang="en">'+marked+'</div><div class="vi">'+esc(vi)+'</div>'+sound(plain)+'</div>';
+}
+const examples={
+  knows:["She know[s] him.","Cô ấy biết anh ấy."],
+  fixes:["She fix[es] bugs.","Cô ấy sửa lỗi."],
+  fix:["They [fix] bugs.","Họ sửa lỗi."],
+  negative:["She [does] not know him.","Cô ấy không biết anh ấy."],
+  question:["[Does] she know him?","Cô ấy có biết anh ấy không?"],
+  list:["The [list] of bugs look[s] long.","Danh sách lỗi có vẻ dài."],
+  testing:["[Testing early] save[s] time.","Kiểm thử sớm giúp tiết kiệm thời gian."],
+  never:["She never repl[ies] late.","Cô ấy không bao giờ trả lời muộn."]
+};
+document.querySelectorAll("[data-example]").forEach(el=>el.innerHTML=ex(...examples[el.dataset.example]));
+const endingRules=[
+  ["A. Thông thường, thêm -s","Thêm -s ngay sau từ gốc. Nếu từ đã kết thúc bằng -e như use, chỉ cần thêm -s.",[
+    ["Mai check[s] the report every day.","Mai kiểm tra báo cáo mỗi ngày."],
+    ["The app use[s] very little memory.","Ứng dụng dùng rất ít bộ nhớ."]
+  ]],
+  ["B. Thêm -es sau -s, -sh, -ch, -x, -z","Ví dụ, pass → passes, finish → finishes, watch → watches, fix → fixes và buzz → buzzes. Với -ch, quy tắc này áp dụng khi đọc là /tʃ/. Một số từ gấp đôi z như quiz → quizzes.",[
+    ["He watch[es] a training video every week.","Anh ấy xem một video hướng dẫn mỗi tuần."],
+    ["She finish[es] work at five.","Cô ấy tan làm lúc năm giờ."]
+  ]],
+  ["C. Phụ âm + y → -ies","Nhìn chữ ngay trước y. Nếu là phụ âm, bỏ y rồi thêm -ies. Trong study và reply, chữ đó là d và l.",[
+    ["He stud[ies] English after work.","Anh ấy học tiếng Anh sau giờ làm."],
+    ["Mai repl[ies] to emails quickly.","Mai trả lời email nhanh chóng."]
+  ]],
+  ["D. Nguyên âm + y → thêm -s","Giữ y khi chữ đứng trước là nguyên âm. Play có a trước y nên viết plays. Enjoy có o trước y nên viết enjoys.",[
+    ["The app play[s] a sound.","Ứng dụng phát ra một âm thanh."],
+    ["She enjoy[s] her work.","Cô ấy yêu thích công việc của mình."]
+  ]],
+  ["E. Go → goes và do → does","Ghi nhớ hai động từ phổ biến này. Khi do là động từ chính với nghĩa làm, nó cũng chia theo chủ ngữ.",[
+    ["Linh go[es] to work by bus.","Linh đi làm bằng xe buýt."],
+    ["He do[es] the final check.","Anh ấy thực hiện bước kiểm tra cuối cùng."]
+  ]],
+  ["F. Have → has","Have có dạng riêng là has với he, she, it hoặc một chủ ngữ ngôi thứ ba số ít. Sau does, dùng lại have.",[
+    ["She [has] a meeting at nine.","Cô ấy có cuộc họp lúc chín giờ."],
+    ["[Does] she [have] a meeting at nine?","Cô ấy có cuộc họp lúc chín giờ không?"]
+  ]]
+];
+const baseRules=[
+  ["A. I và you","Dùng dạng gốc ngay cả khi I hoặc you chỉ một người.",[
+    ["I [work] from home.","Tôi làm việc tại nhà."],
+    ["You [work] from home.","Bạn làm việc tại nhà."]
+  ]],
+  ["B. We, they và chủ ngữ số nhiều","Đuôi -s ở developers cho biết có nhiều người. Động từ đi với chủ ngữ số nhiều giữ nguyên.",[
+    ["The developer check[s] the code.","Lập trình viên kiểm tra mã nguồn."],
+    ["The developers [check] the code.","Các lập trình viên kiểm tra mã nguồn."]
+  ]],
+  ["C. Sau do not và does not","Dùng don’t với I, you, we, they và chủ ngữ số nhiều. Dùng doesn’t với he, she, it và các chủ ngữ ngôi thứ ba số ít khác. Trong cả hai trường hợp, giữ nguyên động từ chính.",[
+    ["They [don’t] [fix] bugs on Sundays.","Họ không sửa lỗi vào Chủ nhật."],
+    ["She [doesn’t] [fix] bugs on Sundays.","Cô ấy không sửa lỗi vào Chủ nhật."]
+  ]],
+  ["D. Câu hỏi dùng do hoặc does","Chọn do hoặc does theo chủ ngữ. Dù động từ gốc kết thúc bằng -y, không đổi thành -ies khi đã có trợ động từ.",[
+    ["[Do] they [study] English?","Họ có học tiếng Anh không?"],
+    ["[Does] she [study] English?","Cô ấy có học tiếng Anh không?"]
+  ]],
+  ["E. Sau can, should, must, will","Dùng dạng gốc với mọi chủ ngữ. Nếu hai động từ cùng phụ thuộc vào can, cả hai cùng giữ nguyên.",[
+    ["She check[s] the file and send[s] it to me.","Cô ấy kiểm tra tệp rồi gửi cho tôi."],
+    ["She can [check] the file and [send] it to me.","Cô ấy có thể kiểm tra tệp rồi gửi cho tôi."]
+  ]],
+  ["F. Sau to trong động từ nguyên mẫu","Trong cấu trúc plan to hoặc want to, chỉ chia plan hoặc want theo chủ ngữ. Động từ sau to giữ dạng gốc.",[
+    ["We [plan] to [fix] the bug today.","Chúng tôi dự định sửa lỗi hôm nay."],
+    ["He plan[s] to [fix] the bug today.","Anh ấy dự định sửa lỗi hôm nay."]
+  ]]
+];
+function renderRules(id,rules){
+  $(id).innerHTML=rules.map(([title,note,pairs])=>'<article class="rule"><h3>'+esc(title)+'</h3><p>'+esc(note)+'</p>'+pairs.map(pair=>ex(...pair)).join("")+'</article>').join("");
+}
+renderRules("endingRules",endingRules);
+renderRules("baseRules",baseRules);
+const mistakes=[
+ ["she work","she works","She là ngôi thứ ba số ít."],
+ ["he fixs","he fixes","Thêm -es sau -x."],
+ ["Linh studys","Linh studies","Đổi y sau phụ âm d thành ies."],
+ ["she plaies","she plays","Trước y là nguyên âm a nên giữ y."],
+ ["they goes","they go","They đi với dạng gốc."],
+ ["does she checks…?","does she check…?","Does đã chia theo she."],
+ ["he doesn’t has","he doesn’t have","Sau doesn’t dùng have."],
+ ["it can runs","it can run","Sau can luôn dùng dạng gốc."]
+];
+$("mistakes").innerHTML=mistakes.map(([wrong,right,note])=>'<tr><td class="incorrect" lang="en"><s>'+esc(wrong)+'</s></td><td class="correct" lang="en">'+esc(right)+'</td><td>'+esc(note)+'</td></tr>').join("");
+
+const verbs=[
+  ["check","checks","kiểm tra số liệu","the figures"],
+  ["send","sends","gửi báo cáo","the report"],
+  ["fix","fixes","sửa lỗi","bugs"],
+  ["watch","watches","xem bản trình diễn","the demo"],
+  ["finish","finishes","hoàn thành báo cáo","the report"],
+  ["reply","replies","trả lời email","to emails"],
+  ["study","studies","nghiên cứu kết quả","the results"],
+  ["play","plays","phát đoạn ghi âm","the recording"],
+  ["go","goes","đến văn phòng","to the office"],
+  ["have","has","có một cuộc họp","a meeting"]
+];
+const subjects=[
+ ["She","Cô ấy",true],["They","Họ",false],["I","Tôi",false],["You","Bạn",false],["We","Chúng tôi",false],
+ ["He","Anh ấy",true],["Mai","Mai",true],["Mai and Linh","Mai và Linh",false],["The developer","Lập trình viên",true],["The developers","Các lập trình viên",false]
+];
+subjects.forEach(([en])=>$("subject").add(new Option(en)));
+verbs.forEach(w=>$("verb").add(new Option(w[0])));
+$("verb").selectedIndex=2;
+function changeSentence(){
+ const [s,vn,singular]=subjects[$("subject").selectedIndex];
+ const [base,third,action,object]=verbs[$("verb").selectedIndex];
+ const mode=$("form").selectedIndex;
+ const lower=s==="I"||s.startsWith("Mai")?s:s.toLowerCase();
+ const verb=singular?third:base;
+ const aux=singular?"Does":"Do";
+ const lines=[
+  [s+" ["+verb+"] "+object+".",vn+" "+action+"."],
+  [s+" ["+aux.toLowerCase()+"n’t] ["+base+"] "+object+".",vn+" không "+action+"."],
+  ["["+aux+"] "+lower+" ["+base+"] "+object+"?",vn+(base==="have"?" ":" có ")+action+" không?"],
+  [s+" [can] ["+base+"] "+object+".",vn+" có thể "+(base==="have"?"họp":action)+"."],
+  [s+" never ["+verb+"] "+object+".",vn+" không bao giờ "+action+"."]
+ ];
+ const [en,vi]=lines[mode];
+ let reason=singular?s+" là chủ ngữ ngôi ba số ít. "+spelling[base]:s+" đi với dạng gốc "+base+".";
+ if(mode===4)reason="Never là trạng từ nên không thay đổi cách chia động từ. "+reason;
+ if(mode===1||mode===2)reason="Với chủ ngữ "+s+", dùng "+aux.toLowerCase()+". Động từ sau trợ động từ giữ dạng gốc "+base+".";
+ if(mode===3)reason="Sau can luôn dùng dạng gốc "+base+", với mọi chủ ngữ.";
+ $("decisionOutput").innerHTML='<div class="actions between"><div lang="en" class="en">'+esc(en).replace(/\[([^\]]+)\]/g,"<b>$1</b>")+'</div>'+sound(en.replace(/[\[\]]/g,""))+'</div><div>'+esc(vi)+'</div><p>'+esc(reason)+'</p>';
+}
+const spelling={
+ check:"Thêm -s vào check.",send:"Thêm -s vào send.",fix:"Fix kết thúc bằng -x nên thêm -es.",
+ watch:"Watch kết thúc bằng -ch đọc là /tʃ/ nên thêm -es.",finish:"Finish kết thúc bằng -sh nên thêm -es.",
+ reply:"Trước y là phụ âm l, đổi y thành ies.",study:"Trước y là phụ âm d, đổi y thành ies.",
+ play:"Trước y là nguyên âm a, giữ y rồi thêm -s.",go:"Ghi nhớ dạng goes của go.",have:"Have đổi thành has."
+};
+["subject","verb","form"].forEach(id=>$(id).onchange=changeSentence);
+changeSentence();
+
+const qs=[
+  ["The manager ___ the sales figures every Monday.",["check","checks","checking","checkes"],1,"The manager tương ứng với she hoặc he. Check kết thúc bằng -ck, chỉ thêm -s."],
+  ["Our engineers ___ software bugs every day.",["fixes","fixing","fixs","fix"],3,"Engineers là số nhiều nên giữ nguyên fix dù từ này kết thúc bằng -x."],
+  ["Each trainee ___ a safety video on the first day.",["watches","watch","watchs","watching"],0,"Each trainee chỉ từng học viên. Watch kết thúc bằng -ch nên thêm -es."],
+  ["Mai usually ___ to customer requests within an hour.",["replys","reply","replies","replyes"],2,"Mai là ngôi ba số ít. Trước y là phụ âm l nên đổi y thành ies."],
+  ["The app ___ a short sound when a message arrives.",["plaies","plays","play","playes"],1,"The app tương ứng với it. Play có nguyên âm a trước y, vì vậy chỉ thêm -s."],
+  ["Does the support team ___ a weekly report?",["sends","sending","sendes","send"],3,"Does đã chia theo chủ ngữ. Sau đó dùng send."],
+  ["My supervisor doesn’t ___ time for a long meeting.",["has","having","have","haves"],2,"Sau doesn’t dùng have. Dạng has chỉ dùng khi have tự chia ở ngôi ba số ít hiện tại đơn."],
+  ["The list of open tickets ___ on the dashboard.",["appears","appear","appearing","appeares"],0,"Danh từ chính là list, số ít. Tickets chỉ bổ nghĩa cho list."],
+  ["Trang and Minh ___ to the office by bus.",["goes","gos","going","go"],3,"Trang and Minh là hai người nên động từ ở dạng gốc."],
+  ["The technician never ___ a repair without testing the device.",["finish","finishes","finishs","finishing"],1,"Never là trạng từ. Finish vẫn chia theo the technician và nhận -es sau -sh."],
+  ["The new tool can ___ hundreds of files in a minute.",["checks","checked","check","checking"],2,"Sau can dùng dạng gốc, dù the new tool là số ít."],
+  ["Before each release, Linh reviews the code and ___ the tests.",["runs","run","running","to run"],0,"Reviews và runs là hai động từ song song cùng chia theo Linh."],
+  ["Testing new features ___ time.",["take","takes","taking","to take"],1,"Cụm Testing new features chỉ một hoạt động. Động từ chính là takes."],
+  ["The analyst plans to ___ the results tomorrow.",["studies","studying","study","studys"],2,"Plans đã chia theo the analyst. Sau plan to dùng study."],
+  ["Who usually ___ the final check?",["does","do","doing","to do"],0,"Who là chủ ngữ chưa xác định. Ở đây does là động từ chính, nghĩa là thực hiện."],
+  ["My colleague ___ to the office on Mondays.",["go","gos","going","goes"],3,"My colleague chỉ một đồng nghiệp. Go đổi thành goes."],
+  ["The assistant ___ a copy of each invoice and sends it to the client.",["make","makes","making","to make"],1,"The assistant là số ít. Makes và sends cùng chia theo chủ ngữ đó."],
+  ["You ___ to the main office every Tuesday.",["goes","gos","go","going"],2,"You đi với dạng gốc go dù chỉ một người hay nhiều người."],
+  ["I ___ the files before sending them to the client.",["check","checks","checkes","checking"],0,"Với I, động từ thường ở hiện tại đơn giữ nguyên dạng gốc."],
+  ["The new printer ___ a lot of paper.",["use","usees","uses","using"],2,"The new printer là một vật. Use đã có e ở cuối, chỉ thêm -s."]
+];
+function quizBuild(){$("questions").innerHTML=qs.map((q,i)=>'<article class="question"><fieldset><legend lang="en">'+(i+1)+'. '+esc(q[0])+'</legend><div class="choicegrid">'+q[1].map((o,j)=>'<label class="choice"><input type="radio" name="q'+i+'" value="'+j+'" required><span>'+esc(o)+'</span></label>').join("")+'</div></fieldset><div class="feedback" id="fb'+i+'" aria-live="polite"></div></article>').join("");$("submitQuiz").disabled=false;$("result").textContent="";updateQuiz()}
+function updateQuiz(){const n=$("quiz").querySelectorAll("input:checked").length;$("answered").textContent=n+"/"+qs.length+" đã chọn";$("progress").style.width=100*n/qs.length+"%"}$("quiz").addEventListener("change",updateQuiz);
+function completed(q){return q[0].replace("___",q[1][q[2]])}
+$("quiz").onsubmit=e=>{
+  e.preventDefault();
+  const form=new FormData(e.target);
+  let score=0;
+  qs.forEach((q,i)=>{
+    const ok=form.get("q"+i)===String(q[2]);
+    if(ok)score++;
+    $("fb"+i).innerHTML='<div class="'+(ok?"correct":"incorrect")+'"><b>'+(ok?"✓ Chính xác":"✗ Đáp án đúng là "+esc(q[1][q[2]]))+'</b></div><div>'+esc(q[3])+'</div><div lang="en">'+esc(completed(q))+' '+sound(completed(q))+'</div>';
+  });
+  $("result").textContent=score+"/"+qs.length+" điểm";
+  $("result").className=score>=16?"correct":"";
+  $("quiz").querySelectorAll("input").forEach(x=>x.disabled=true);
+  $("submitQuiz").disabled=true;
+  $("result").scrollIntoView({block:"center"});
+};
+$("resetQuiz").onclick=()=>{stop();quizBuild();$("practice").scrollIntoView({block:"start"})};
+quizBuild();
+const ts=[
+  ["Mai kiểm tra báo cáo mỗi sáng.","Mai checks the report every morning.","Mai là ngôi thứ ba số ít nên check thêm -s."],
+  ["Các kỹ sư sửa lỗi mỗi ngày.","The engineers fix bugs every day.","The engineers chỉ nhiều người nên giữ nguyên fix."],
+  ["Nam sửa lỗi thanh toán vào thứ Sáu hằng tuần.","Nam fixes payment errors every Friday.","Nam là ngôi thứ ba số ít. Fix kết thúc bằng -x nên thêm -es."],
+  ["Ứng dụng phát một đoạn ghi âm ngắn.","The app plays a short recording.","The app tương ứng với it. Trước y là a nên giữ y và thêm -s."],
+  ["Quản lý của bạn có trả lời email vào buổi tối không?","Does your manager reply to emails in the evening?","Does đã chia theo your manager nên giữ nguyên reply."],
+  ["Cô ấy không gửi báo cáo vào cuối tuần.","She doesn’t send reports on weekends.","Sau doesn’t dùng send."],
+  ["Linh nghiên cứu kết quả trước mỗi cuộc họp.","Linh studies the results before each meeting.","Linh là ngôi thứ ba số ít. Study có phụ âm d trước y nên đổi thành studies."],
+  ["Chúng tôi không có cuộc họp nào vào thứ Hai.","We don’t have any meetings on Mondays.","We đi với don’t. Sau don’t dùng have."],
+  ["Anh ấy có thể kiểm tra tệp rồi gửi cho tôi.","He can check the file and send it to me.","Check và send cùng đi sau can nên đều giữ nguyên."],
+  ["Mai không bao giờ đi làm muộn.","Mai never goes to work late.","Never là trạng từ. Go vẫn chia theo Mai thành goes."],
+  ["Mỗi nhân viên mới đều xem một video hướng dẫn.","Each new employee watches a training video.","Each new employee là số ít. Watch kết thúc bằng -ch nên thêm -es."],
+  ["Nam thường kiểm thử xong trước bữa trưa.","Nam usually finishes testing before lunch.","Finish chia theo Nam, thêm -es sau -sh."]
+];
+$("translations").innerHTML=ts.map((t,i)=>'<article class="panel"><label for="tr'+i+'"><b>'+(i+1)+'. '+esc(t[0])+'</b></label><textarea id="tr'+i+'" placeholder="Viết câu tiếng Anh của bạn…"></textarea><details><summary>Đáp án tham khảo</summary>'+ex(t[1],t[2])+'</details></article>').join("");
+$("showAll").onclick=()=>{let a=[...$("translations").querySelectorAll("details")],show=!a.every(d=>d.open);a.forEach(d=>d.open=show);$("showAll").textContent=show?"Ẩn tất cả đáp án":"Hiện tất cả đáp án"};
+let audio=null,token=0,hide=null;
+function msg(t){clearTimeout(hide);$("status").hidden=false;$("message").textContent=t}function end(){clearTimeout(hide);$("status").hidden=true}
+function stop(){token++;if(audio){audio.pause();audio.removeAttribute("src");audio=null}if("speechSynthesis"in window)speechSynthesis.cancel();end()}
+function ttsUrl(t){return "https://translate.google.com/translate_tts?ie=UTF-8&total=1&idx=0&client=tw-ob&tl=en-US&q="+encodeURIComponent(t)+"&textlen="+t.length}
+function nativeSpeech(t,id,fallback=false){if(id!==token)return;if(!("speechSynthesis"in window)){msg("Không thể phát âm trên thiết bị này.");hide=setTimeout(end,6500);return}const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=Number($("rate").value);const voice=speechSynthesis.getVoices().find(v=>v.lang==="en-US");if(voice)u.voice=voice;u.onstart=()=>{if(id===token)msg(fallback?"Google TTS không khả dụng · Đang đọc bằng giọng thiết bị":"Đang đọc · Giọng thiết bị")};u.onend=()=>{if(id===token)end()};u.onerror=()=>{if(id===token){msg("Không phát được âm thanh. Hãy thử trình duyệt khác.");hide=setTimeout(end,6500)}};msg("Đang tải giọng thiết bị…");try{speechSynthesis.speak(u)}catch{u.onerror()}}
+function speak(t){stop();const id=token;if($("mode").value==="b"){nativeSpeech(t,id);return}let parts=[],part="";for(const w of t.split(/\s+/)){if(part&&(part+" "+w).length>175){parts.push(part);part=w}else part=part?part+" "+w:w}if(part)parts.push(part);let k=0;function play(){if(id!==token)return;if(k>=parts.length){end();return}let a=new Audio();audio=a;a.playbackRate=Number($("rate").value);let failed=false;const fail=()=>{if(failed||id!==token)return;failed=true;clearTimeout(timer);a.pause();a.removeAttribute("src");nativeSpeech(parts.slice(k).join(" "),id,true)};let timer=setTimeout(fail,6500);a.onplaying=()=>{clearTimeout(timer);if(id===token)msg("Đang nghe · Google TTS")};a.onended=()=>{clearTimeout(timer);if(!failed&&id===token){k++;play()}};a.onerror=fail;a.src=ttsUrl(parts[k]);msg("Đang tải phát âm…");a.play().catch(fail)}play()}
+$("stop").onclick=stop;
+window.addEventListener("pagehide",stop);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)speak(b.dataset.say);const tab=e.target.closest("[data-tab]");if(tab){stop();document.querySelectorAll("[data-tab]").forEach(x=>{x.classList.toggle("active",x===tab);x.setAttribute("aria-current",x===tab?"page":"false")});document.querySelectorAll(".view").forEach(x=>x.hidden=x.id!==tab.dataset.tab);window.scrollTo({top:0,behavior:"auto"})}});
+</script>
+</body></html>
