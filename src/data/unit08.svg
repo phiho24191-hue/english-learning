@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="560" viewBox="0 0 1000 560" fill="#fffdf6" stroke="#173f48" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <g id="ground"><ellipse cx="100" cy="119" rx="74" ry="7" fill="#bbdcd5" stroke="none"/></g>
+  <g id="person"><path d="M-20 33Q-20 12 0 12T20 33Z" fill="#65c7af"/><circle cx="0" cy="0" r="14" fill="#ffcb96"/><path d="M-14 0Q-14-15 0-15T14-2L4-8Q-4-1-14 0" fill="#173f48"/></g>
+  <g id="peer"><path d="M-20 33Q-20 12 0 12T20 33Z" fill="#ffcb6e"/><circle cx="0" cy="0" r="14" fill="#eaa578"/><path d="M-14 1Q-16-15 0-15T14 2Q3 1 0-8Q-1 0-14 1" fill="#173f48"/></g>
+  <g id="arrow"><path d="M-17 0H17L7-10M17 0L7 10" fill="none"/></g>
+  <g id="check"><circle cx="0" cy="0" r="21" fill="#65c7af"/><path d="M-10 0L-3 7 11-8" fill="none"/></g>
+  <g id="file"><path d="M0 0H48L64 16V88H0Z" fill="#fffdf6"/><path d="M48 0V16H64" fill="#9ebcfa"/><path d="M12 28H51M12 41H51M12 54H37" fill="none"/></g>
+  <g id="cal"><rect x="-49" y="-40" width="98" height="84" rx="5" fill="#fffdf6"/><rect x="-49" y="-40" width="98" height="21" rx="5" fill="#9ebcfa"/><path d="M-27-48V-32M27-48V-32M-16-18V42M16-18V42M-47 2H47M-47 23H47" fill="none"/></g>
+  <g id="wrench"><path d="M-5 14A19 19 0 0 1-9-20L-8-3H8L9-20A19 19 0 0 1 5 14V61Q0 68-5 61Z" fill="#9ebcfa"/></g>
+  <g id="letter"><rect x="-43" y="-28" width="86" height="56" rx="5" fill="#ffcb6e"/><path d="M-42-25L0 6 42-25M-41 26L-13-3M41 26L13-3" fill="none"/></g>
+  <g id="spark"><path d="M0-9V9M-9 0H9" fill="none"/></g>
+  <g id="chart"><path d="M42 22V109H166" fill="none"/><rect x="55" y="81" width="21" height="27" rx="5" fill="#9ebcfa"/><rect x="90" y="62" width="21" height="46" rx="5" fill="#9ebcfa"/><rect x="125" y="31" width="21" height="77" rx="5" fill="#65c7af"/></g>
+  <g id="plant"><path d="M0 0Q-3-28 1-48M0-20Q-32-14-32-47Q-1-47 0-20M0-36Q3-70 34-67Q34-37 0-36" fill="#65c7af"/><path d="M-31 0Q-4-20 32 0Z" fill="#ffcb6e"/></g>
+ </defs>
+ <g transform="translate(0 0)">
+  <use xlink:href="#ground"/><use xlink:href="#peer" transform="translate(131 61) rotate(0) scale(1.63)"/><rect x="35" y="74" width="64" height="42" rx="5" fill="#9ebcfa"/><path d="M55 74V65H79V74M36 92H98M67 91V99" fill="none"/><use xlink:href="#arrow" transform="translate(73 45) rotate(-22) scale(1.1)"/><use xlink:href="#check" transform="translate(160 36) rotate(0) scale(0.8)"/>
+ </g>
+ <g transform="translate(200 0)">
+  <use xlink:href="#ground"/><path d="M33 112Q100 83 167 112V118H33Z" fill="#ffcb6e"/><use xlink:href="#plant" transform="translate(99 107) rotate(0) scale(1.18)"/><use xlink:href="#spark" transform="translate(51 37) rotate(0) scale(1)"/><use xlink:href="#spark" transform="translate(151 64) rotate(0) scale(0.7)"/>
+ </g>
+ <g transform="translate(400 0)">
+  <use xlink:href="#ground"/><rect x="95" y="49" width="51" height="39" rx="5" fill="#9ebcfa"/><circle cx="108" cy="35" r="14" fill="#fffdf6"/><circle cx="135" cy="35" r="14" fill="#fffdf6"/><path d="M146 61L170 50V87L146 76ZM121 89L104 116M121 89L137 116" fill="#ffcb6e"/><path d="M23 71Q53 33 83 71Q53 109 23 71Z" fill="#fffdf6"/><circle cx="53" cy="71" r="13" fill="#65c7af"/><circle cx="53" cy="71" r="5" fill="#173f48"/>
+ </g>
+ <g transform="translate(600 0)">
+  <use xlink:href="#ground"/><path d="M50 20H150M100 20V41" fill="none"/><rect x="88" y="40" width="24" height="14" rx="5" fill="#9ebcfa"/><circle cx="100" cy="71" r="22" fill="#ffcb6e"/><path d="M93 80L90 66 100 71 110 66 107 80M56 91Q46 108 56 118M101 101V118M145 86Q157 100 145 117" fill="none"/><path d="M53 39Q31 72 53 72T53 39ZM147 39Q125 72 147 72T147 39Z" fill="#9ebcfa"/>
+ </g>
+ <g transform="translate(800 0)">
+  <use xlink:href="#ground"/><rect x="35" y="47" width="35" height="70" rx="5" fill="#9ebcfa"/><rect x="145" y="47" width="22" height="70" rx="5" fill="#9ebcfa"/><rect x="46" y="61" width="110" height="17" rx="5" fill="#fa826f"/><path d="M64 62L55 77M88 62L79 77M112 62L103 77M136 62L127 77" fill="none"/><rect x="74" y="15" width="50" height="33" rx="5" fill="#65c7af"/><path d="M75 25H123M82 37H92M104 37H115" fill="none"/>
+ </g>
+ <g transform="translate(0 140)">
+  <use xlink:href="#ground"/><use xlink:href="#cal" transform="translate(94 68) rotate(0) scale(1.08)"/><use xlink:href="#check" transform="translate(145 93) rotate(0) scale(1.29)"/>
+ </g>
+ <g transform="translate(200 140)">
+  <use xlink:href="#ground"/><use xlink:href="#peer" transform="translate(53 87) rotate(0) scale(1)"/><use xlink:href="#person" transform="translate(148 87) rotate(0) scale(1)"/><path d="M30 20H92V58H67L60 69 49 58H30Z" fill="#fffdf6"/><path d="M107 20H169V58H149L142 69 131 58H107Z" fill="#fffdf6"/><path d="M50 39L58 47 73 30" fill="none"/><path d="M130 30l18 18m-18 0 18-18" stroke="#fa826f" stroke-width="6"/>
+ </g>
+ <g transform="translate(400 140)">
+  <use xlink:href="#ground"/><use xlink:href="#letter" transform="translate(77 80) rotate(0) scale(1.14)"/><path d="M85 73Q85 35 136 35V16L173 45 136 74V56Q106 56 85 73Z" fill="#65c7af"/>
+ </g>
+ <g transform="translate(600 140)">
+  <use xlink:href="#ground"/><path d="M56 80H144L135 116H65Z" fill="#9ebcfa"/><rect x="48" y="77" width="104" height="10" rx="5" fill="#fffdf6"/><path d="M68 26H132L121 61H79Z" fill="#ffcb6e"/><path d="M82 27l7 33m11-33v33m18-33-7 33M73 41H127M76 51H124" fill="none"/><use xlink:href="#arrow" transform="translate(46 49) rotate(90) scale(0.8)"/><use xlink:href="#arrow" transform="translate(154 49) rotate(90) scale(0.8)"/>
+ </g>
+ <g transform="translate(800 140)">
+  <use xlink:href="#ground"/><path d="M38 22V111H168M48 92L75 66 99 76 118 54" fill="none"/><path d="M118 54L138 64 163 28" stroke-dasharray="4 8" fill="none"/><circle cx="98" cy="37" r="21" fill="#ffcb6e"/><text x="98" y="46" font-size="29" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#173f48" stroke="none">?</text>
+ </g>
+ <g transform="translate(0 280)">
+  <use xlink:href="#ground"/><circle cx="85" cy="67" r="48" fill="#fffdf6"/><circle cx="85" cy="67" r="33" fill="#fa826f"/><circle cx="85" cy="67" r="17" fill="#fffdf6"/><path d="M85 67L138 26M86 52L85 67 100 68M120 40L125 21 140 14 137 26 152 26 136 39Z" fill="#65c7af"/><use xlink:href="#check" transform="translate(149 93) rotate(0) scale(1.24)"/>
+ </g>
+ <g transform="translate(200 280)">
+  <use xlink:href="#ground"/><use xlink:href="#chart" transform="translate(0 0) rotate(0) scale(1)"/><path d="M32 52H172" stroke="#fa826f" stroke-width="4" stroke-dasharray="6 7"/><use xlink:href="#arrow" transform="translate(164 33) rotate(-90) scale(0.9)"/>
+ </g>
+ <g transform="translate(400 280)">
+  <use xlink:href="#ground"/><path d="M35 113L49 64 63 113ZM38 101L56 88M41 88L59 101M137 113L151 64 165 113ZM140 101L158 88M143 88L161 101" fill="none"/><circle cx="49" cy="58" r="7" fill="#65c7af"/><circle cx="151" cy="58" r="7" fill="#65c7af"/><path d="M61 42Q77 58 61 74M69 33Q94 58 69 83M139 42Q123 58 139 74M131 33Q106 58 131 83" fill="none"/><path d="M102 18L83 66H99L93 106 118 49H105L114 18Z" fill="#ffcb6e"/>
+ </g>
+ <g transform="translate(600 280)">
+  <use xlink:href="#ground"/><rect x="29" y="40" width="142" height="75" rx="5" fill="#65c7af"/><path d="M100 42Q67 23 35 35V104Q67 92 100 111Q133 92 165 104V35Q133 23 100 42Z" fill="#fffdf6"/><path d="M100 42V109M48 51H84M48 64H84M48 77H72M114 51H151M114 64H151M114 77H135" fill="none"/><path d="M134 33V81L144 73 154 81V33Z" fill="#ffcb6e"/>
+ </g>
+ <g transform="translate(800 280)">
+  <use xlink:href="#ground"/><rect x="74" y="21" width="10" height="94" rx="5" fill="#ffcb6e"/><use xlink:href="#plant" transform="translate(94 114) rotate(0) scale(1.25)"/><path d="M77 82L95 87M77 87L95 82M55 115h90" fill="none"/>
+ </g>
+ <g transform="translate(0 420)">
+  <use xlink:href="#ground"/><use xlink:href="#file" transform="translate(34 21) rotate(0) scale(1)"/><text x="66" y="99" font-size="18" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#173f48" stroke="none">OLD</text><path d="M28 27l72 75M101 26L28 102" fill="none"/><use xlink:href="#cal" transform="translate(140 73) rotate(0) scale(0.73)"/><use xlink:href="#check" transform="translate(163 96) rotate(0) scale(0.8)"/>
+ </g>
+ <g transform="translate(200 420)">
+  <use xlink:href="#ground"/><use xlink:href="#person" transform="translate(66 72) rotate(0) scale(1.4)"/><path d="M126 62V113" fill="none"/><path d="M111 17H141L161 37V65L141 85H111L91 65V37Z" fill="#fa826f"/><text x="126" y="59" font-size="24" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#173f48" stroke="none">NO</text>
+ </g>
+ <g transform="translate(400 420)">
+  <use xlink:href="#ground"/><use xlink:href="#file" transform="translate(21 24) rotate(0) scale(1)"/><path d="M34 91H70M34 102H58" fill="none"/><use xlink:href="#arrow" transform="translate(104 68) rotate(0) scale(0.73)"/><rect x="123" y="38" width="58" height="61" rx="5" fill="#65c7af"/><path d="M133 54h3m8 0h26M133 69h3m8 0h26M133 84h3m8 0h26" fill="none"/>
+ </g>
+ <g transform="translate(600 420)">
+  <use xlink:href="#ground"/><rect x="33" y="23" width="98" height="90" rx="5" fill="#fffdf6"/><text x="82" y="49" font-size="21" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#173f48" stroke="none">FEE</text><text x="82" y="92" font-size="31" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#173f48" stroke="none">$25</text><path d="M49 91L116 62" fill="none"/><circle cx="139" cy="82" r="32" fill="#ffcb6e"/><text x="139" y="92" font-size="30" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" fill="#173f48" stroke="none">$0</text>
+ </g>
+ <g transform="translate(800 420)">
+  <use xlink:href="#ground"/><path d="M22 83H178V99H22ZM42 100V115H57V100M143 100V115H158V100" fill="#9ebcfa"/><path d="M34 83V37H43V83M157 83V37H166V83M44 40Q100 115 156 40M65 64V83M135 64V83" fill="none"/><use xlink:href="#wrench" transform="translate(119 32) rotate(46) scale(0.9)"/><path d="M73 27v13m-14-1 8 8M61 56h9" fill="none"/>
+ </g>
+</svg>

@@ -1,0 +1,39 @@
+.sentence-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.copy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--accent);
+  background: var(--panel);
+  padding: 6px 9px;
+  cursor: pointer;
+}
+.copy-button:hover {
+  border-color: var(--accent);
+}
+.sentence-actions button {
+  min-height: 36px;
+}
+@media (pointer: coarse) {
+  .sentence-actions button {
+    min-height: 44px;
+  }
+}
+@media print {
+  .sentence-actions {
+    display: none;
+  }
+}

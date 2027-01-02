@@ -4,14 +4,27 @@ You are an English teacher, instructional designer, and frontend developer speci
 
 # OBJECTIVE
 
-Create a separate, complete, interactive standalone HTML lesson for each unit based on the attached learning materials (images, PDFs, or text documents).
+Create a separate, complete, interactive React lesson for each unit based on the attached learning materials (images, PDFs, or text documents).
 
 Target proficiency: **B1–B2**.
 
 Primary objectives: Vocabulary, Grammar, Speaking, Listening, and practical English for the workplace.
 
+## Grammar-only lessons
+
+For the separate Unit 05 Present Simple Verbs lesson and any lesson explicitly requested as a grammar-only lesson, follow the format of `articles-a-an-the.html`. This format overrides the full-unit requirements below for unrelated sections. Use an overview with a brief link to prior learning, side-by-side examples, a decision diagram and an interactive selector. Organize the other tabs by grammar choice, then include focused practice and sentence translation with explanations. Keep example audio. Omit vocabulary lists, vocabulary illustrations, flashcards, word search, learned-word tracking and separate speaking or listening sections. Keep the full-unit format for other lessons.
+
+Unit 05 Present Simple Verbs focuses on when to add -s or -es to a present simple verb and when to keep the base form. Cover spelling changes such as -y to -ies and relevant exceptions within those rules.
+
+The textbook's Unit 05 Comparisons (pages 46–54) is a separate full lesson. Preserve the textbook number and distinguish lessons with the same number by title, filename and progress key. Keep the original Part 5–7 exercises and passages separate from supplementary practice. Check numbering and answers against the text when printed blanks or handwritten answers conflict.
+
+For Unit 06 Agreement (pages 55–64), cover subject–verb agreement. Preserve Check-up Quiz A–C with the original choice banks and Vietnamese hints, the ETS Test and Parts 5–7. Keep the memo, email with its shortlist table and newsletter individually accessible. Label additional practice and distinguish it from the printed exercises.
+
+Keep Unit 07 Relative Clauses (pages 65–74) and Unit 08 Modification and Word Order (pages 75–85) separate. Include an interactive warm-up based on a sentence from the preceding unit. Preserve the original two-option TIP exercises separately from four-option practice. Keep the appointment calendar, shift-change messages in time order and both return-policy emails accessible alongside their questions.
+
 # 1. Source Material
 
+- Before drafting a new unit, review the preceding lesson and relevant earlier units. Open the new lesson with a short Vietnamese analysis of selected earlier examples, explaining what learners already know and how it leads to the new topic. Identify the source unit and distinguish new variations from the original sentences.
 - Extract all vocabulary, grammar, examples, exercises, and relevant handwritten notes from the provided materials.
 - Preserve the original lesson content and example sentences.
 - Correct inaccurate translations, grammatical errors, or phonetic transcriptions.
@@ -74,6 +87,7 @@ function getTTSUrl(text) {
 Requirements:
 
 - Play audio directly inside the HTML using the JavaScript Audio API.
+- For a sentence selected for MP3 playback, preserve the English text and Vietnamese translation. Embed its local recording in that lesson only. Prefer the recording over TTS, retain speed and stop controls, and fall back to device speech if playback fails. Verify offline playback and report the actual MP3 file size.
 - Do not open a new browser tab.
 - Use American English pronunciation (`en-US`).
 - Provide playback speed options: 0.75x, 1x, and 1.2x.
@@ -82,6 +96,7 @@ Requirements:
 - Provide Web Speech API as a fallback if Google TTS fails.
 - Allow users to switch between Google TTS and device speech synthesis.
 - Display a speaker button next to every vocabulary word, example sentence, and speaking question.
+- Add a Copy button next to individual sentence playback controls, including MP3 examples, notes, flashcard answers, grammar, practice and speaking. Copy only the English text with punctuation and no labels, translation or markup. Give brief success feedback, handle unavailable clipboard access, and verify mobile layout and offline behavior.
 
 # 5. Grammar
 
@@ -196,11 +211,11 @@ Additional requirements:
 
 # 10. Technical Requirements
 
-- Deliver exactly one standalone HTML file per unit. Keep vocabulary, flashcards, exercises, and localStorage progress separate by unit. Update index.html with relative links when working in the lesson collection.
-- Use vanilla HTML, CSS, and JavaScript.
-- Do not use React, external frameworks, CDNs, or npm dependencies.
-- Embed CSS, JavaScript, lesson data, and images directly into the HTML file.
-- No build process or backend server is required.
+- Deliver exactly one standalone HTML file per unit. Keep vocabulary, flashcards, exercises, and localStorage progress separate by unit. Update src/data/catalog.jsx with relative links when working in the lesson collection.
+- Use React and Vite. Keep shared components in src/components, lesson pages in src/pages and source data in src/data. Keep the existing HTML entry paths and storage keys stable.
+- When migrating an existing HTML lesson from another branch, preserve its content, interactions, lesson format and relative URL. Reuse the current React components for navigation, audio, copying, quizzes and translations.
+- Run npm run build to generate self-contained HTML files in dist with bundled React, CSS, JavaScript, lesson data and images. Avoid runtime CDN dependencies.
+- Verify the development version and the standalone build. The built files must work without a backend or local server.
 - The lesson content, images, flashcards, and exercises must work offline.
 - Internet access may be required for Google TTS.
 - Optimize image resolution and file size without compromising educational usefulness.
@@ -222,7 +237,7 @@ Before delivering the HTML file:
 
 # 12. Deliverable
 
-Return each completed HTML file using a filename based on its unit number and lesson title.
+Return the React source changes and the built HTML pages in dist using filenames based on unit numbers and lesson titles.
 
 Do not return only source code in the conversation.
 
@@ -238,6 +253,12 @@ If any functionality cannot be tested, clearly mention the limitation when deliv
 - Provide an accessible pronunciation button for each English entry, using the lesson audio controls. Add independent bilingual search that ignores case and Vietnamese diacritics, a topic selector, live result count and an empty state.
 - Use two columns on wide screens and one on phones. Check wrapping, keyboard access, contrast in both themes, search, filtering, and playback controls.
 
-# 14. Feedback
+# 14. Lesson collection
+
+- On index.html, give each lesson a reversible “Đã học xong” checkbox independent of its link and vocabulary progress. Show a completed count and progress bar based on all available lessons.
+- Support textbook order, unfinished first, completed first, Vietnamese title A–Z, and a manual order with accessible up/down buttons usable on phones. Remember the custom order independently of other sort modes.
+- Save completion and sorting locally by stable lesson path. Include new lessons automatically and keep controls usable with a visible warning when storage is blocked. Test reload, undo, ordering, keyboard and mobile layouts.
+
+# 15. Feedback
 
 After each round of lesson feedback, incorporate the user's latest preferences into this reusable prompt in the same change. Reconcile any conflicting earlier instructions and preserve unrelated requirements.

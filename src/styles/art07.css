@@ -1,0 +1,24 @@
+.word-visual .tile {
+  background-image: url("../data/unit07.svg");
+}
+.reading-document td:first-child {
+  font-weight: 700;
+  color: var(--accent);
+  width: 24%;
+}
+@media (max-width: 600px) {
+  .reading-document thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .reading-document tr {
+    display: grid;
+  }
+  .reading-document td:first-child {
+    width: auto;
+    background: var(--panel);
+  }
+}

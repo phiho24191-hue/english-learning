@@ -1,0 +1,19 @@
+{
+  "name": "english-learning",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node build.mjs",
+    "preview": "vite preview",
+    "test": "npm run build && node --test"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.8",
+    "prettier": "3.8.1"
+  }
+}

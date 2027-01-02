@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="280" viewBox="0 0 1000 280" fill="#fffdf6" stroke="#173f48" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <ellipse id="ground" cx="100" cy="119" rx="76" ry="7" fill="#beded6" stroke="none"/>
+  <g id="person"><path d="M-18 33Q-18 12 0 12T18 33Z"/><circle r="12" fill="#ffc68a"/></g>
+  <g id="document"><path d="M0 0H48L64 16V88H0Z"/><path d="M48 0V16H64" fill="#86cfbf"/><path d="M12 27H51M12 40H51M12 53H37" fill="none"/></g>
+  <g id="box"><path d="M0 0H40V34H0Z" fill="#ffbf64"/><path d="M15 0H25V14L20 11 15 14Z"/></g>
+  <g id="coin"><circle r="16" fill="#ffca65"/><text y="7" font-family="Arial,sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#183f46" stroke="none">$</text></g>
+  <g id="arrow"><path d="M0 0H25M16-9L25 0 16 9" fill="none"/></g>
+ </defs>
+ <g transform="translate(0 0)">
+  <use xlink:href="#ground"/><use xlink:href="#box" transform="translate(27 67) scale(1.35)"/>
+  <circle cx="62" cy="44" r="26"/><path d="M62 28V44L75 50" fill="none"/>
+  <path d="M107 63Q125 49 128 26Q139 21 144 33L142 53H162Q178 53 172 70L163 97Q161 106 149 106H107Z" fill="#ffcc8a"/>
+  <rect x="92" y="60" width="21" height="49" rx="4" fill="#53b6a4"/><path d="M157 31L164 21M164 41L178 37"/>
+ </g>
+ <g transform="translate(200 0)">
+  <use xlink:href="#ground"/><use xlink:href="#document" transform="translate(44 17) scale(1.1)"/>
+  <path d="M130 84L160 113" stroke-width="14"/><path d="M130 84L160 113" stroke="#ffbd59" stroke-width="7"/>
+  <circle cx="110" cy="65" r="34" fill="#9dd5ed"/><circle cx="110" cy="65" r="26"/>
+  <path d="M95 65L105 75 124 54" fill="none" stroke="#17806d" stroke-width="6"/>
+ </g>
+ <g transform="translate(400 0)">
+  <use xlink:href="#ground"/><path d="M45 45V117"/><circle cx="45" cy="40" r="24" stroke="#d75a42" stroke-width="6"/>
+  <path d="M40 51V28H47Q61 35 47 41H40" fill="none"/><path d="M30 25L60 55" stroke="#d75a42" stroke-width="5"/>
+  <path d="M66 86L82 62H136L150 85 170 90V106H55V93Z" fill="#6cbbae"/>
+  <path d="M80 84L91 68H129L140 84ZM110 70V83" fill="#d5eff0"/>
+  <circle cx="80" cy="106" r="11"/><circle cx="146" cy="106" r="11"/>
+  <g transform="rotate(6 133 37)"><rect x="96" y="17" width="75" height="36" rx="5" fill="#ffca65"/><text x="133" y="42" text-anchor="middle" stroke="none" fill="#163e49" font-family="Arial,sans-serif" font-weight="bold" font-size="21">$200</text></g>
+ </g>
+ <g transform="translate(600 0)">
+  <use xlink:href="#ground"/>
+  <rect x="20" y="30" width="77" height="54" rx="5" fill="#8cc9dc"/>
+  <path d="M58 85V101M35 102H78M33 53L43 43M35 66L55 46" fill="none"/>
+  <use xlink:href="#box" x="58" y="81"/><use xlink:href="#arrow" transform="translate(106 61)"/>
+  <use xlink:href="#coin" x="148" y="100"/><use xlink:href="#coin" x="163" y="76"/><use xlink:href="#coin" x="149" y="50"/>
+ </g>
+ <g transform="translate(800 0)">
+  <use xlink:href="#ground"/>
+  <path d="M102 47H175V114H102Z"/><path d="M123 68H155V114H123Z" fill="#89c7bb"/>
+  <path d="M103 26H174L183 48Q177 64 161 50Q150 65 139 50Q129 65 117 50Q104 64 94 48Z" fill="#ff9669"/>
+  <path d="M117 49L122 27M139 49V27M161 49L157 27"/>
+  <use xlink:href="#person" x="28" y="76" fill="#69bbaf"/><use xlink:href="#arrow" transform="translate(50 81) scale(.8)"/>
+  <path d="M72 67H105L101 109H77Z" fill="#ffc95e"/><path d="M69 66H109M88 65L83 46H69" fill="none"/>
+ </g>
+ <g transform="translate(0 140)">
+  <use xlink:href="#ground"/><path d="M28 112L45 54 62 112ZM36 89H54" fill="#84c9be"/><circle cx="45" cy="47" r="7" fill="#ffa659"/>
+  <path d="M57 34Q70 47 57 60M66 26Q88 47 66 68M33 34Q20 47 33 60M24 26Q2 47 24 68" fill="none" stroke="#247c72"/>
+  <rect x="132" y="23" width="46" height="90" rx="8"/><rect x="138" y="33" width="34" height="61" rx="3" fill="#92cce1"/>
+  <path d="M151 103H159"/><use xlink:href="#arrow" transform="translate(85 76) scale(1.4)"/>
+  <text x="103" y="52" font-family="monospace" font-weight="bold" font-size="20" text-anchor="middle" fill="#163e49" stroke="none">0101</text>
+ </g>
+ <g transform="translate(200 140)">
+  <use xlink:href="#ground"/><rect x="47" y="24" width="92" height="94" rx="6" fill="#3d9486"/><path d="M60 25V116M74 55Q61 38 82 35Q93 19 106 36Q132 40 117 55V65H74Z"/>
+  <path d="M91 52V64M103 52V64M74 78H111M74 89H100" fill="none"/>
+  <path d="M117 85L110 121 128 111 145 123 152 83Z" fill="#f18e67"/><circle cx="137" cy="76" r="26" fill="#ffca65"/>
+  <text x="137" y="84" text-anchor="middle" font-size="23" font-weight="bold" font-family="Arial,sans-serif" fill="#173f48" stroke="none">20</text><path d="M153 39L161 26M162 47L178 41M31 34V54M21 44H41"/>
+ </g>
+ <g transform="translate(400 140)">
+  <use xlink:href="#ground"/><rect x="69" y="18" width="94" height="65" rx="5"/>
+  <path d="M81 32H148V70H81ZM102 32V48H81M126 70V51H148" fill="#a4d6d0"/>
+  <circle cx="113" cy="55" r="6" fill="#f48c66"/>
+  <use xlink:href="#person" transform="translate(42 63) scale(1.45)" fill="#5bb8ab"/>
+  <path d="M58 91L77 94 97 72" fill="none" stroke-width="8"/><path d="M92 77L113 55"/>
+  <use xlink:href="#person" x="138" y="79" fill="#ffbd56"/><use xlink:href="#person" x="171" y="79" fill="#89b9db"/>
+ </g>
+ <g transform="translate(600 140)">
+  <use xlink:href="#ground"/><path d="M100 34V111M68 111H132M36 40H164" stroke-width="6"/>
+  <path d="M25 86L50 40 75 86M125 86L150 40 175 86" fill="none"/>
+  <path d="M20 86H80Q50 124 20 86Z" fill="#ffbe63"/><path d="M120 86H180Q150 124 120 86Z" fill="#72c7b6"/>
+  <circle cx="100" cy="40" r="16" fill="#fffdf7"/><text x="100" y="48" text-anchor="middle" font-size="24" font-family="Arial,sans-serif" font-weight="bold" fill="#163e49" stroke="none">?</text>
+ </g>
+ <g transform="translate(800 140)">
+  <use xlink:href="#ground"/><use xlink:href="#person" x="100" y="25" fill="#f5ad61"/><use xlink:href="#person" x="38" y="51" fill="#72b5d9"/><use xlink:href="#person" x="162" y="51" fill="#ec8a67"/>
+  <ellipse cx="100" cy="76" rx="66" ry="27" fill="#83cbbd"/>
+  <path d="M78 62H111L119 80H86Z"/><path d="M91 69H104"/>
+  <use xlink:href="#person" x="66" y="89" fill="#f8bb62"/><use xlink:href="#person" x="134" y="89" fill="#79adc6"/>
+ </g>
+</svg>

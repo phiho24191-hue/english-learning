@@ -1,0 +1,96 @@
+header a {
+  text-underline-offset: 4px;
+}
+header a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #e7ab43;
+  outline-offset: 3px;
+}
+.view,
+#quizForm {
+  scroll-margin-top: 100px;
+}
+.view,
+.panel,
+.rule,
+fieldset,
+select {
+  min-width: 0;
+}
+.panel,
+.rule,
+td,
+th {
+  overflow-wrap: anywhere;
+}
+.tri .panel {
+  display: flex;
+  flex-direction: column;
+}
+.tri .key {
+  margin-top: auto;
+  font-size: 18px;
+}
+.tri .key strong,
+.ex strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.decision-output .en {
+  font-size: 22px;
+}
+.decision-output strong {
+  font-size: inherit;
+}
+.decision-output .ex {
+  padding: 0;
+  border: none;
+  margin: 0;
+}
+.lead b {
+  color: var(--ink);
+}
+.diagram > .branch {
+  grid-template-columns: 1fr 2fr;
+}
+@media (max-width: 700px) {
+  header {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+  nav {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 3px;
+    padding: 6px;
+  }
+  nav button {
+    min-height: 44px;
+    grid-column: span 2;
+    padding: 7px 1px;
+    font-size: clamp(12px, 3.75vw, 15px);
+  }
+  nav button:nth-last-child(-n + 2) {
+    grid-column: span 3;
+  }
+  .diagram > .branch {
+    grid-template-columns: 1fr;
+  }
+  .diagram .node {
+    padding: 9px;
+  }
+  .diagram .result {
+    font-size: 17px;
+  }
+  .tablewrap table {
+    table-layout: fixed;
+  }
+  td,
+  th {
+    padding: 7px 4px;
+    font-size: 13px;
+  }
+  th:last-child {
+    width: 40%;
+  }
+}

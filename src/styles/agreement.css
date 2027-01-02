@@ -1,0 +1,4 @@
+@import "./lesson.css";
+.word-visual .tile {
+  background-image: url("../data/unit06.svg");
+}
